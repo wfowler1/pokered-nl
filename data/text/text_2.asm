@@ -1,892 +1,897 @@
 _AIBattleWithdrawText::
 	text_ram wTrainerName
-	text " with-"
-	line "drew @"
+	text " riep" ; " with-"
+	line "@" ; "drew @"
 	text_ram wEnemyMonNick
-	text "!"
+	text " terug!" ; "!"
 	prompt
 
 _AIBattleUseItemText::
 	text_ram wTrainerName
 	text_start
-	line "used @"
+	line "deed@" ; "used @"
 	text_ram wNameBuffer
 	text_start
-	cont "on @"
+	cont "op @" ; "on @"
 	text_ram wEnemyMonNick
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _TradeWentToText::
 	text_ram wStringBuffer
-	text " went"
-	line "to @"
+	text " ging" ; " went"
+	line "naar @" ; "to @"
 	text_ram wLinkEnemyTrainerName
-	text "."
+	text "." ; "."
 	done
 
 _TradeForText::
-	text "For <PLAYER>'s"
+	text "Voor <PLAYER>'s" ; "For <PLAYER>'s"
 	line "@"
 	text_ram wStringBuffer
-	text ","
+	text "," ; ","
 	done
 
 _TradeSendsText::
 	text_ram wLinkEnemyTrainerName
-	text " sends"
+	text " stuurde" ; " sends"
 	line "@"
 	text_ram wNameBuffer
-	text "."
+	text "." ; "."
 	done
 
 _TradeWavesFarewellText::
 	text_ram wLinkEnemyTrainerName
-	text " waves"
-	line "farewell as"
+	text " zwaait" ; " waves"
+	line "vaarwel terwijl" ; "farewell as"
 	done
 
 _TradeTransferredText::
 	text_ram wNameBuffer
-	text " is"
-	line "transferred."
+	text " wordt" ; " is"
+	line "verstuurd." ; "transferred."
 	done
 
 _TradeTakeCareText::
-	text "Take good care of"
+	text "Pas goed op" ; "Take good care of"
 	line "@"
 	text_ram wNameBuffer
-	text "."
+	text "." ; "."
 	done
 
 _TradeWillTradeText::
 	text_ram wLinkEnemyTrainerName
-	text " will"
-	line "trade @"
+	text " ruilt" ; " will"
+	line "@" ; "trade @"
 	text_ram wNameBuffer
 	text_start
 	done
 
 _TradeforText::
-	text "for <PLAYER>'s"
+	text "voor <PLAYER>'s" ; "for <PLAYER>'s"
 	line "@"
 	text_ram wStringBuffer
-	text "."
+	text "." ; "."
 	done
 
 _PlaySlotMachineText::
-	text "A slot machine!"
-	line "Want to play?"
+	text "Een fruitautomaat!" ; "A slot machine!"
+	line "Wil je spelen?" ; "Want to play?"
 	done
 
 _OutOfCoinsSlotMachineText::
-	text "Darn!"
-	line "Ran out of coins!"
+	text "Verdraaid!" ; "Darn!"
+	line "Geen munten meer!" ; "Ran out of coins!"
 	done
 
 _BetHowManySlotMachineText::
-	text "Bet how many"
-	line "coins?"
+	text "Hoeveel munten zet" ; "Bet how many"
+	line "je in?" ; "coins?"
 	done
 
 _StartSlotMachineText::
-	text "Start!"
+	text "Begin!" ; "Start!"
 	done
 
 _NotEnoughCoinsSlotMachineText::
-	text "Not enough"
-	line "coins!"
+	text "Niet genoeg" ; "Not enough"
+	line "munten!" ; "coins!"
 	prompt
 
 _OneMoreGoSlotMachineText::
-	text "One more "
-	line "go?"
+	text "Nog één" ; "One more "
+	line "keer?" ; "go?"
 	done
 
 _LinedUpText::
-	text " lined up!"
-	line "Scored @"
+	text "op een rij!" ; " lined up!"
+	line "Scoorde @" ; "Scored @"
 	text_ram wStringBuffer
-	text " coins!"
+	text "munten!" ; " coins!"
 	done
 
 _NotThisTimeText::
-	text "Not this time!"
+	text "Dit keer niet!" ; "Not this time!"
 	prompt
 
 _YeahText::
-	text "Yeah!@"
+	text "Ja!@" ; "Yeah!@"
 	text_end
 
 _DexSeenOwnedText::
-	text "#DEX   Seen:@"
+	text "#DEX Gespot:@" ; "#DEX   Seen:@"
 	text_decimal wDexRatingNumMonsSeen, 1, 3
 	text_start
-	line "         Owned:@"
+	line "         Bezit:@" ; "         Owned:@"
 	text_decimal wDexRatingNumMonsOwned, 1, 3
 	text_end
 
 _DexRatingText::
-	text "#DEX Rating<COLON>"
+	text "Score #DEX<COLON>" ; "#DEX Rating<COLON>"
 	done
 
 _GymStatueText1::
 	text_ram wGymCityName
 	text_start
-	line "#MON GYM"
-	cont "LEADER: @"
+	line "#MON-GYMLEIDER" ; "#MON GYM"
+	cont "@" ; "LEADER: @"
 	text_ram wGymLeaderName
 	text_start
 
-	para "WINNING TRAINERS:"
-	line "<RIVAL>"
+	para "WINNENDE TRAINERS:" ; "WINNING TRAINERS:"
+	line "<RIVAL>" ; "<RIVAL>"
 	done
 
 _GymStatueText2::
 	text_ram wGymCityName
 	text_start
-	line "#MON GYM"
-	cont "LEADER: @"
+	line "#MON-GYMLEIDER" ; "#MON GYM"
+	cont "@" ; "LEADER: @"
 	text_ram wGymLeaderName
 	text_start
 
-	para "WINNING TRAINERS:"
-	line "<RIVAL>"
-	cont "<PLAYER>"
+	para "WINNENDE TRAINERS:" ; "WINNING TRAINERS:"
+	line "<RIVAL>" ; "<RIVAL>"
+	cont "<PLAYER>" ; "<PLAYER>"
 	done
 
 _ViridianCityPokecenterGuyText::
-	text "#MON CENTERs"
-	line "heal your tired,"
-	cont "hurt or fainted"
-	cont "#MON!"
+	text "#MONCENTRA" ; "#MON CENTERs"
+	line "genezen je" ; "heal your tired,"
+	cont "vermoeide of" ; "hurt or fainted"
+	cont "bezeerde #MON!" ; "#MON!"
 	done
 
 _PewterCityPokecenterGuyText::
-	text "Yawn!"
+	text "Gaap!" ; "Yawn!"
 
-	para "When JIGGLYPUFF"
-	line "sings, #MON"
-	cont "get drowsy..."
+	para "Als JIGGLYPUFF" ; "When JIGGLYPUFF"
+	line "zingt, worden" ; "sings, #MON"
+	cont "#MON suf..." ; "get drowsy..."
 
-	para "...Me too..."
-	line "Snore..."
+	para "...Ik ook..." ; "...Me too..."
+	line "Snurk..." ; "Snore..."
 	done
 
 _CeruleanPokecenterGuyText::
-	text "BILL has lots of"
-	line "#MON!"
+	text "BILL heeft veel" ; "BILL has lots of"
+	line "#MON!" ; "#MON!"
 
-	para "He collects rare"
-	line "ones too!"
+	para "Hij verzamelt ook" ; "He collects rare"
+	line "een hoop zeldzame!" ; "ones too!"
 	done
 
 _LavenderPokecenterGuyText::
-	text "CUBONEs wear"
-	line "skulls, right?"
+	text "CUBONEs werken" ; "CUBONEs wear"
+	line "toch schedels?" ; "skulls, right?"
 
-	para "People will pay a"
-	line "lot for one!"
+	para "Mensen betalen er" ; "People will pay a"
+	line "een hoop voor!" ; "lot for one!"
 	done
 
 _MtMoonPokecenterBenchGuyText::
-	text "If you have too"
-	line "many #MON, you"
-	cont "should store them"
-	cont "via PC!"
+	text "Als je veel" ; "If you have too"
+	line "#MON hebt," ; "many #MON, you"
+	cont "bewaar ze dan in" ; "should store them"
+	cont "de PC!" ; "via PC!"
 	done
 
 _RockTunnelPokecenterGuyText::
-	text "I heard that"
-	line "GHOSTs haunt"
-	cont "LAVENDER TOWN!"
+	text "Ik hoor GEESTEN" ; "I heard that"
+	line "rondspoken in" ; "GHOSTs haunt"
+	cont "LAVENDER TOWN!" ; "LAVENDER TOWN!"
 	done
 
 _UnusedBenchGuyText1::
-	text "I wish I could"
-	line "catch #MON."
+	text "Ik wou dat ik meer" ; "I wish I could"
+	line "#MON had." ; "catch #MON."
 	done
 
 _UnusedBenchGuyText2::
-	text "I'm tired from"
-	line "all the fun..."
+	text "Ik ben moe van" ; "I'm tired from"
+	line "alle lol..." ; "all the fun..."
 	done
 
 _UnusedBenchGuyText3::
-	text "SILPH's manager"
-	line "is hiding in the"
-	cont "SAFARI ZONE."
+	text "SILPHs manager zit" ; "SILPH's manager"
+	line "verstopt in de" ; "is hiding in the"
+	cont "SAFARIZONE." ; "SAFARI ZONE."
 	done
 
 _VermilionPokecenterGuyText::
-	text "It is true that a"
-	line "higher level"
-	cont "#MON will be"
-	cont "more powerful..."
+	text "#MON van een" ; "It is true that a"
+	line "hoger level zijn" ; "higher level"
+	cont "inderdaad" ; "#MON will be"
+	cont "krachtiger..." ; "more powerful..."
 
-	para "But, all #MON"
-	line "will have weak"
-	cont "points against"
-	cont "specific types."
+	para "Maar alle #MON" ; "But, all #MON"
+	line "zijn zwak tegen" ; "will have weak"
+	cont "bepaalde types." ; "points against"
 
-	para "So, there is no"
-	line "universally"
-	cont "strong #MON."
+	para "Dus er is geen" ; "So, there is no"
+	line "#MON bestand" ; "universally"
+	cont "tegen alles." ; "strong #MON."
 	done
 
 _CeladonCityPokecenterGuyText::
-	text "If I had a BIKE,"
-	line "I would go to"
-	cont "CYCLING ROAD!"
+	text "Als ik een FIETS" ; "If I had a BIKE,"
+	line "had, zou ik naar" ; "I would go to"
+	cont "het FIETSPAD gaan!" ; "CYCLING ROAD!"
 	done
 
 _FuchsiaCityPokecenterGuyText::
-	text "If you're studying "
-	line "#MON, visit"
-	cont "the SAFARI ZONE."
+	text "Als je #MON" ; "If you're studying "
+	line "bestudeert, ga" ; "#MON, visit"
+	cont "eens naar het" ; "the SAFARI ZONE."
+	cont "SAFARIGEBIED."
 
-	para "It has all sorts"
-	line "of rare #MON."
+	para "Daar zijn allerlei" ; "It has all sorts"
+	line "zeldzame #MON." ; "of rare #MON."
 	done
 
 _CinnabarPokecenterGuyText::
-	text "#MON can still"
-	line "learn techniques"
-	cont "after canceling"
-	cont "evolution."
+	text "#MON leren nog" ; "#MON can still"
+	line "steeds aanvallen" ; "learn techniques"
+	cont "nadat je een" ; "after canceling"
+	cont "evolutie stopzet." ; "evolution."
 
-	para "Evolution can wait"
-	line "until new moves"
-	cont "have been learned."
+	para "Je kunt wachten" ; "Evolution can wait"
+	line "met evolutie tot" ; "until new moves"
+	cont "je nieuwe" ; "have been learned."
+	cont "aanvallen leert."
 	done
 
 _SaffronCityPokecenterGuyText1::
-	text "It would be great"
-	line "if the ELITE FOUR"
-	cont "came and stomped"
-	cont "TEAM ROCKET!"
+	text "Het zou top zijn" ; "It would be great"
+	line "als de ELITE FOUR" ; "if the ELITE FOUR"
+	cont "hier TEAM ROCKET" ; "came and stomped"
+	cont "kwamen aanpakken." ; "TEAM ROCKET!"
 	done
 
 _SaffronCityPokecenterGuyText2::
-	text "TEAM ROCKET took"
-	line "off! We can go"
-	cont "out safely again!"
-	cont "That's great!"
+	text "TEAM ROCKET is er" ; "TEAM ROCKET took"
+	line "vandoor! Nu is" ; "off! We can go"
+	cont "het weer veilig" ; "out safely again!"
+	cont "op straat! Top!" ; "That's great!"
 	done
 
 _CeladonCityHotelText::
-	text "My sis brought me"
-	line "on this vacation!"
+	text "Mijn zus nam me" ; "My sis brought me"
+	line "mee op deze" ; "on this vacation!"
+	cont "vakantie!"
 	done
 
 _BookcaseText::
-	text "Crammed full of"
-	line "#MON books!"
+	text "Volgepropt met" ; "Crammed full of"
+	line "#MON-boeken!" ; "#MON books!"
 	done
 
 _NewBicycleText::
-	text "A shiny new"
-	line "BICYCLE!"
+	text "Een glimmende" ; "A shiny new"
+	line "nieuwe FIETS!" ; "BICYCLE!"
 	done
 
 _PushStartText::
-	text "Push START to"
-	line "open the MENU!"
+	text "Druk START om het" ; "Push START to"
+	line "MENU te openen!" ; "open the MENU!"
 	done
 
 _SaveOptionText::
-	text "The SAVE option is"
-	line "on the MENU"
-	cont "screen."
+	text "De OPSLA-knop zit" ; "The SAVE option is"
+	line "in het MENU." ; "on the MENU"
 	done
 
 _StrengthsAndWeaknessesText::
-	text "All #MON types"
-	line "have strong and"
-	cont "weak points"
-	cont "against others."
+	text "Alle #MON-types" ; "All #MON types"
+	line "zijn sterk en" ; "have strong and"
+	cont "zwak tegen" ; "weak points"
+	cont "anderen." ; "against others."
 	done
 
 _TimesUpText::
-	text "PA: Ding-dong!"
+	text "INTERCOM: Ding-" ; "PA: Ding-dong!"
+	line "Dong!"
 
-	para "Time's up!"
+	para "De tijd is om!" ; "Time's up!"
 	prompt
 
 _GameOverText::
-	text "PA: Your SAFARI"
-	line "GAME is over!"
+	text "INTERCOM: Jouw" ; "PA: Your SAFARI"
+	line "SAFARISPEL is" ; "GAME is over!"
+	cont "voorbij!"
 	done
 
 _CinnabarGymQuizIntroText::
-	text "#MON Quiz!"
+	text "#MON-Quiz!" ; "#MON Quiz!"
 
-	para "Get it right and"
-	line "the door opens to"
-	cont "the next room!"
+	para "Beantwoord alles" ; "Get it right and"
+	line "goed en de deur" ; "the door opens to"
+	cont "gaat open!" ; "the next room!"
 
-	para "Get it wrong and"
-	line "face a trainer!"
+	para "Maak een fout en" ; "Get it wrong and"
+	line "je moet vechten!" ; "face a trainer!"
 
-	para "If you want to"
-	line "conserve your"
-	cont "#MON for the"
-	cont "GYM LEADER..."
+	para "Als je jouw" ; "If you want to"
+	line "#MON niet wil" ; "conserve your"
+	cont "vermoeien voor" ; "#MON for the"
+	cont "de eindstrijd..." ; "GYM LEADER..."
 
-	para "Then get it right!"
-	line "Here we go!"
+	para "Geen fouten maken!" ; "Then get it right!"
+	line "Daar gaan we!" ; "Here we go!"
 	prompt
 
 _CinnabarQuizQuestionsText1::
-	text "CATERPIE evolves"
-	line "into BUTTERFREE?"
+	text "CATERPIE verandert" ; "CATERPIE evolves"
+	line "in BUTTERFREE?" ; "into BUTTERFREE?"
 	done
 
 _CinnabarQuizQuestionsText2::
-	text "There are 9"
-	line "certified #MON"
-	cont "LEAGUE BADGEs?"
+	text "Er zijn 9 #MON-" ; "There are 9"
+	line "LEAGUE-BADGEs?" ; "certified #MON"
 	done
 
 _CinnabarQuizQuestionsText3::
-	text "POLIWAG evolves 3"
-	line "times?"
+	text "POLIWAG evolueert" ; "POLIWAG evolves 3"
+	line "3 keer?" ; "times?"
 	done
 
 _CinnabarQuizQuestionsText4::
-	text "Are thunder moves"
-	line "effective against"
-	cont "ground element-"
-	cont "type #MON?"
+	text "Zijn donder-" ; "Are thunder moves"
+	line "aanvallen" ; "effective against"
+	cont "effectief tegen" ; "ground element-"
+	cont "grond-#MON?" ; "type #MON?"
 	done
 
 _CinnabarQuizQuestionsText5::
-	text "#MON of the"
-	line "same kind and"
-	cont "level are not"
-	cont "identical?"
+	text "#MON van" ; "#MON of the"
+	line "hetzelfde type en" ; "same kind and"
+	cont "level zijn niet" ; "level are not"
+	cont "identiek?" ; "identical?"
 	done
 
 _CinnabarQuizQuestionsText6::
-	text "TM28 contains"
-	line "TOMBSTONER?"
+	text "TM28 bevat" ; "TM28 contains"
+	line "GRAFSTENER?" ; "TOMBSTONER?"
 	done
 
 _CinnabarGymQuizCorrectText::
-	text "You're absolutely"
-	line "correct!"
+	text "Je hebt helemaal" ; "You're absolutely"
+	line "gelijk!" ; "correct!"
 
-	para "Go on through!@"
+	para "Ga verder!@" ; "Go on through!@"
 	text_end
 
 _CinnabarGymQuizIncorrectText::
-	text "Sorry! Bad call!"
+	text "Sorry! Foutje!" ; "Sorry! Bad call!"
 	prompt
 
 _MagazinesText::
-	text "#MON magazines!"
+	text "#MON-" ; "#MON magazines!"
+	line "tijdschriften!"
 
-	para "#MON notebooks!"
+	para "#MON-" ; "#MON notebooks!"
+	line "notitieblokken!"
 
-	para "#MON graphs!"
+	para "#MON-grafieken!" ; "#MON graphs!"
 	done
 
 _BillsHouseMonitorText::
-	text "TELEPORTER is"
-	line "displayed on the"
-	cont "PC monitor."
+	text "Op het scherm" ; "TELEPORTER is"
+	line "staat" ; "displayed on the"
+	cont "TELEPORTEERDER." ; "PC monitor."
 	done
 
 _BillsHouseInitiatedText::
-	text "<PLAYER> initiated"
-	line "TELEPORTER's Cell"
-	cont "Separator!@"
+	text "<PLAYER> startte" ; "<PLAYER> initiated"
+	line "Celsplitser van" ; "TELEPORTER's Cell"
+	cont "TELEPORTEERDER!@" ; "Separator!@"
 	text_end
 
 _BillsHousePokemonListText1::
-	text "BILL's favorite"
-	line "#MON list!"
+	text "Lijst met BILL's" ; "BILL's favorite"
+	line "favo #MON!" ; "#MON list!"
 	prompt
 
 _BillsHousePokemonListText2::
-	text "Which #MON do"
-	line "you want to see?"
+	text "Welke #MON wil" ; "Which #MON do"
+	line "je zien?" ; "you want to see?"
 	done
 
 _OakLabEmailText::
-	text "There's an e-mail"
-	line "message here!"
+	text "Er staat hier een" ; "There's an e-mail"
+	line "e-mailbericht!" ; "message here!"
 
-	para "..."
+	para "..." ; "..."
 
-	para "Calling all"
-	line "#MON trainers!"
+	para "Oproep aan alle" ; "Calling all"
+	line "#MON-trainers!" ; "#MON trainers!"
 
-	para "The elite trainers"
-	line "of #MON LEAGUE"
-	cont "are ready to take"
-	cont "on all comers!"
+	para "De elite-trainers" ; "The elite trainers"
+	line "van de #MON-" ; "of #MON LEAGUE"
+	cont "LEAGUE zijn klaar" ; "are ready to take"
+	cont "voor de strijd!" ; "on all comers!"
 
-	para "Bring your best"
-	line "#MON and see"
-	cont "how you rate as a"
-	cont "trainer!"
+	para "Breng je beste" ; "Bring your best"
+	line "#MON en test" ; "#MON and see"
+	cont "hoe goed jij bent" ; "how you rate as a"
+	cont "als trainer!" ; "trainer!"
 
-	para "#MON LEAGUE HQ"
-	line "INDIGO PLATEAU"
+	para "#MON-LEAGUE" ; "#MON LEAGUE HQ"
+	line "INDIGO PLATEAU" ; "INDIGO PLATEAU"
 
-	para "PS: PROF.OAK,"
-	line "please visit us!"
-	cont "..."
+	para "PS: PROF.OAK, kom" ; "PS: PROF.OAK,"
+	line "ook eens langs!" ; "please visit us!"
+	cont "..." ; "..."
 	done
 
 _GameCornerCoinCaseText::
-	text "A COIN CASE is"
-	line "required!"
+	text "Een GELDKISTJE is" ; "A COIN CASE is"
+	line "vereist!" ; "required!"
 	done
 
 _GameCornerNoCoinsText::
-	text "You don't have"
-	line "any coins!"
+	text "Je hebt geen" ; "You don't have"
+	line "munten!" ; "any coins!"
 	done
 
 _GameCornerOutOfOrderText::
-	text "OUT OF ORDER"
-	line "This is broken."
+	text "BUITEN WERKING" ; "OUT OF ORDER"
+	line "Dit is kapot." ; "This is broken."
 	done
 
 _GameCornerOutToLunchText::
-	text "OUT TO LUNCH"
-	line "This is reserved."
+	text "AAN HET LUNCHEN" ; "OUT TO LUNCH"
+	line "Gereserveerd." ; "This is reserved."
 	done
 
 _GameCornerSomeonesKeysText::
-	text "Someone's keys!"
-	line "They'll be back."
+	text "Iemands sleutels!" ; "Someone's keys!"
+	line "Komen vast terug." ; "They'll be back."
 	done
 
 _JustAMomentText::
-	text "Just a moment."
+	text "Een ogenblik." ; "Just a moment."
 	done
 
 TMNotebookText::
-	text "It's a pamphlet"
-	line "on TMs."
+	text "Een bijsluiter" ; "It's a pamphlet"
+	line "voor TM's." ; "on TMs."
 
-	para "..."
+	para "..." ; "..."
 
-	para "There are 50 TMs"
-	line "in all."
+	para "In totaal zijn er" ; "There are 50 TMs"
+	line "50 TM's." ; "in all."
 
-	para "There are also 5"
-	line "HMs that can be"
-	cont "used repeatedly."
+	para "Er zijn ook vijf" ; "There are also 5"
+	line "VM's om meermaals" ; "HMs that can be"
+	cont "te gebruiken." ; "used repeatedly."
 
-	para "SILPH CO.@"
+	para "SILPH B.V.@" ; "SILPH CO.@"
 	text_end
 
 _TurnPageText::
-	text "Turn the page?"
+	text "Pagina omslaan?" ; "Turn the page?"
 	done
 
 _ViridianSchoolNotebookText5::
-	text "GIRL: Hey! Don't"
-	line "look at my notes!@"
+	text "MEISJE: He! Niet" ; "GIRL: Hey! Don't"
+	line "zomaar lezen!@" ; "look at my notes!@"
 	text_end
 
 _ViridianSchoolNotebookText1::
-	text "Looked at the"
-	line "notebook!"
+	text "Keek naar het" ; "Looked at the"
+	line "notitieboek!" ; "notebook!"
 
-	para "First page..."
+	para "Eerste pagina..." ; "First page..."
 
-	para "# BALLs are"
-	line "used to catch"
-	cont "#MON."
+	para "Met #BALLEN kun" ; "# BALLs are"
+	line "je #MON" ; "used to catch"
+	cont "vangen." ; "#MON."
 
-	para "Up to 6 #MON"
-	line "can be carried."
+	para "Je kunt 6 #MON" ; "Up to 6 #MON"
+	line "met je meedragen." ; "can be carried."
 
-	para "People who raise"
-	line "and make #MON"
-	cont "fight are called"
-	cont "#MON trainers."
+	para "Mensen die #MON" ; "People who raise"
+	line "trainen en ermee" ; "and make #MON"
+	cont "vechten noem je" ; "fight are called"
+	cont "#MON-trainers." ; "#MON trainers."
 	prompt
 
 _ViridianSchoolNotebookText2::
-	text "Second page..."
+	text "Tweede pagina..." ; "Second page..."
 
-	para "A healthy #MON"
-	line "may be hard to"
-	cont "catch, so weaken"
-	cont "it first!"
+	para "Een gezonde" ; "A healthy #MON"
+	line "#MON is lastig" ; "may be hard to"
+	cont "te vangen," ; "catch, so weaken"
+	cont "verzwak 't eerst!" ; "it first!"
 
-	para "Poison, burns and"
-	line "other damage are"
-	cont "effective!"
+	para "Gif, brandwonden" ; "Poison, burns and"
+	line "en andere schade" ; "other damage are"
+	cont "zijn effectief!" ; "effective!"
 	prompt
 
 _ViridianSchoolNotebookText3::
-	text "Third page..."
+	text "Derde pagina..." ; "Third page..."
 
-	para "#MON trainers"
-	line "seek others to"
-	cont "engage in #MON"
-	cont "fights."
+	para "#MON-trainers" ; "#MON trainers"
+	line "zoeken anderen op" ; "seek others to"
+	cont "voor #MON-" ; "engage in #MON"
+	cont "gevechten." ; "fights."
 
-	para "Battles are"
-	line "constantly fought"
-	cont "at #MON GYMs."
+	para "In #MON-GYMs" ; "Battles are"
+	line "wordt constant" ; "constantly fought"
+	cont "gevochten." ; "at #MON GYMs."
 	prompt
 
 _ViridianSchoolNotebookText4::
-	text "Fourth page..."
+	text "Vierde pagina..." ; "Fourth page..."
 
-	para "The goal for"
-	line "#MON trainers"
-	cont "is to beat the "
-	cont "top 8 #MON"
-	cont "GYM LEADERs."
+	para "Het doel van" ; "The goal for"
+	line "#MON-trainers" ; "#MON trainers"
+	cont "is om de 8" ; "is to beat the "
+	cont "GYMLEIDERS te" ; "top 8 #MON"
+	cont "verslaan." ; "GYM LEADERs."
 
-	para "Do so to earn the"
-	line "right to face..."
+	para "Zo verdien je het" ; "Do so to earn the"
+	line "recht om tegen..." ; "right to face..."
 
-	para "The ELITE FOUR of"
-	line "#MON LEAGUE!"
+	para "De ELITE FOUR van" ; "The ELITE FOUR of"
+	line "de #MON-LEAGUE" ; "#MON LEAGUE!"
+	cont "te vechten!"
 	prompt
 
 _EnemiesOnEverySideText::
-	text "Enemies on every"
-	line "side!"
+	text "Overal zijn" ; "Enemies on every"
+	line "vijanden!" ; "side!"
 	done
 
 _WhatGoesAroundComesAroundText::
-	text "What goes around"
-	line "comes around!"
+	text "Wat je zaait zul" ; "What goes around"
+	line "je oogsten!" ; "comes around!"
 	done
 
 _FightingDojoText::
-	text "FIGHTING DOJO"
+	text "VECHTDOJO" ; "FIGHTING DOJO"
 	done
 
 _IndigoPlateauHQText::
-	text "INDIGO PLATEAU"
-	line "#MON LEAGUE HQ"
+	text "INDIGO-PLATEAU" ; "INDIGO PLATEAU"
+	line "#MON-LEAGUE-HQ" ; "#MON LEAGUE HQ"
 	done
 
 _RedBedroomSNESText::
-	text "<PLAYER> is"
-	line "playing the SNES!"
-	cont "...Okay!"
-	cont "It's time to go!"
+	text "<PLAYER> speelt op" ; "<PLAYER> is"
+	line "de SNES!" ; "playing the SNES!"
+	cont "...Oké!" ; "...Okay!"
+	cont "Tijd om te gaan!" ; "It's time to go!"
 	done
 
 _Route15UpstairsBinocularsText::
-	text "Looked into the"
-	line "binoculars..."
+	text "Keek in de" ; "Looked into the"
+	line "verrekijker..." ; "binoculars..."
 
-	para "A large, shining"
-	line "bird is flying"
-	cont "toward the sea."
+	para "Een grote," ; "A large, shining"
+	line "glimmende vogel" ; "bird is flying"
+	cont "vliegt naar zee." ; "toward the sea."
 	done
 
 _AerodactylFossilText::
-	text "AERODACTYL Fossil"
-	line "A primitive and"
-	cont "rare #MON."
+	text "AERODACTYL-Fossiel" ; "AERODACTYL Fossil"
+	line "Zeldzame, primi-" ; "A primitive and"
+	cont "tieve #MON." ; "rare #MON."
 	done
 
 _KabutopsFossilText::
-	text "KABUTOPS Fossil"
-	line "A primitive and"
-	cont "rare #MON."
+	text "KABUTOPS-FOSSIEL" ; "KABUTOPS Fossil"
+	line "Zeldzame, primi-" ; "A primitive and"
+	cont "tieve #MON." ; "rare #MON."
 	done
 
 _LinkCableHelpText1::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "Using a Game Link"
-	line "Cable"
+	para "Gebruik een GAME" ; "Using a Game Link"
+	line "LINK-Snoer" ; "Cable"
 	prompt
 
 _LinkCableHelpText2::
-	text "Which heading do"
-	line "you want to read?"
+	text "Welk deel wil je" ; "Which heading do"
+	line "lezen?" ; "you want to read?"
 	done
 
 _LinkCableInfoText1::
-	text "When you have"
-	line "linked your GAME"
-	cont "BOY with another"
-	cont "GAME BOY, talk to"
-	cont "the attendant on"
-	cont "the right in any"
-	cont "#MON CENTER."
+	text "Als je de GAME BOY" ; "When you have"
+	line "hebt gelinkt met" ; "linked your GAME"
+	cont "een andere GAME" ; "BOY with another"
+	cont "BOY, praat dan" ; "GAME BOY, talk to"
+	cont "met de persoon" ; "the attendant on"
+	cont "rechts in een" ; "the right in any"
+	cont "#MONCENTRUM." ; "#MON CENTER."
 	prompt
 
 _LinkCableInfoText2::
-	text "COLOSSEUM lets"
-	line "you play against"
-	cont "a friend."
+	text "COLOSSEUM laat je" ; "COLOSSEUM lets"
+	line "spelen tegen een" ; "you play against"
+	cont "vriend." ; "a friend."
 	prompt
 
 _LinkCableInfoText3::
-	text "TRADE CENTER is"
-	line "used for trading"
-	cont "#MON."
+	text "RUILCENTRUM is" ; "TRADE CENTER is"
+	line "waar je #MON" ; "used for trading"
+	cont "kunt ruilen." ; "#MON."
 	prompt
 
 _ViridianSchoolBlackboardText1::
-	text "The blackboard"
-	line "describes #MON"
-	cont "STATUS changes"
-	cont "during battles."
+	text "Het krijtbord" ; "The blackboard"
+	line "benoemt STATUS-" ; "describes #MON"
+	cont "wisselingen tij-" ; "STATUS changes"
+	cont "dens gevechten." ; "during battles."
 	prompt
 
 _ViridianSchoolBlackboardText2::
-	text "Which heading do"
-	line "you want to read?"
+	text "Welk deel wil je" ; "Which heading do"
+	line "lezen?" ; "you want to read?"
 	done
 
 _ViridianBlackboardSleepText::
-	text "A #MON can't"
-	line "attack if it's"
-	cont "asleep!"
+	text "Een #MON kan" ; "A #MON can't"
+	line "niet aanvallen" ; "attack if it's"
+	cont "als het slaapt!" ; "asleep!"
 
-	para "#MON will stay"
-	line "asleep even after"
-	cont "battles."
+	para "#MON blijven na" ; "#MON will stay"
+	line "gevechten door-" ; "asleep even after"
+	cont "slapen." ; "battles."
 
-	para "Use AWAKENING to"
-	line "wake them up!"
+	para "Maak ze wakker met" ; "Use AWAKENING to"
+	line "een ONTWAKER!" ; "wake them up!"
 	prompt
 
 _ViridianBlackboardPoisonText::
-	text "When poisoned, a"
-	line "#MON's health"
-	cont "steadily drops."
+	text "Bij gif daalt het" ; "When poisoned, a"
+	line "leven van je" ; "#MON's health"
+	cont "#MON gestaag." ; "steadily drops."
 
-	para "Poison lingers"
-	line "after battles."
+	para "Gif blijft na het" ; "Poison lingers"
+	line "gevecht hangen." ; "after battles."
 
-	para "Use an ANTIDOTE"
-	line "to cure poison!"
+	para "Gebruik TEGENGIF" ; "Use an ANTIDOTE"
+	line "om te genezen!" ; "to cure poison!"
 	prompt
 
 _ViridianBlackboardPrlzText::
-	text "Paralysis could"
-	line "make #MON"
-	cont "moves misfire!"
+	text "Door verlamming" ; "Paralysis could"
+	line "kunnen aanvallen" ; "make #MON"
+	cont "missen!" ; "moves misfire!"
 
-	para "Paralysis remains"
-	line "after battles."
+	para "Verlamming blijft" ; "Paralysis remains"
+	line "na het gevecht." ; "after battles."
 
-	para "Use PARLYZ HEAL"
-	line "for treatment!"
+	para "Met VERLAMZALF" ; "Use PARLYZ HEAL"
+	line "behandel je het!" ; "for treatment!"
 	prompt
 
 _ViridianBlackboardBurnText::
-	text "A burn reduces"
-	line "power and speed."
-	cont "It also causes"
-	cont "ongoing damage."
+	text "Verbranding" ; "A burn reduces"
+	line "verlaagt aanval" ; "power and speed."
+	cont "en snelheid. Ook" ; "It also causes"
+	cont "doet het schade." ; "ongoing damage."
 
-	para "Burns remain"
-	line "after battles."
+	para "Verbranding blijft" ; "Burns remain"
+	line "na gevechten." ; "after battles."
 
-	para "Use BURN HEAL to"
-	line "cure a burn!"
+	para "Gebruik BRANDZAL" ; "Use BURN HEAL to"
+	line "om te genezen!" ; "cure a burn!"
 	prompt
 
 _ViridianBlackboardFrozenText::
-	text "If frozen, a"
-	line "#MON becomes"
-	cont "totally immobile!"
+	text "Een bevroren" ; "If frozen, a"
+	line "#MON kan niet" ; "#MON becomes"
+	cont "meer bewegen!" ; "totally immobile!"
 
-	para "It stays frozen"
-	line "even after the"
-	cont "battle ends."
+	para "Het blijft na het" ; "It stays frozen"
+	line "gevecht ook nog" ; "even after the"
+	cont "bevroren." ; "battle ends."
 
-	para "Use ICE HEAL to"
-	line "thaw out #MON!"
+	para "Ontdooi de #MON" ; "Use ICE HEAL to"
+	line "met IJSGENEZER!" ; "thaw out #MON!"
 	prompt
 
 _VermilionGymTrashText::
-	text "Nope, there's"
-	line "only trash here."
+	text "Nope, hier is" ; "Nope, there's"
+	line "alleen afval." ; "only trash here."
 	done
 
 _VermilionGymTrashSuccessText1::
-	text "Hey! There's a"
-	line "switch under the"
-	cont "trash!"
-	cont "Turn it on!"
+	text "He! Er zit een" ; "Hey! There's a"
+	line "schakelaar onder" ; "switch under the"
+	cont "het afval!" ; "trash!"
+	cont "Zet eens aan!" ; "Turn it on!"
 
-	para "The 1st electric"
-	line "lock opened!@"
+	para "Eerste elektrische" ; "The 1st electric"
+	line "slot opende!@" ; "lock opened!@"
 	text_end
 
 _VermilionGymTrashSuccessText2::
-	text "Hey! There's"
-	line "another switch"
-	cont "under the trash!"
-	cont "Turn it on!"
+	text "He! Nog een" ; "Hey! There's"
+	line "schakelaar onder" ; "another switch"
+	cont "het afval!" ; "under the trash!"
+	cont "Zet eens aan!" ; "Turn it on!"
 	prompt
 
 _VermilionGymTrashSuccessText3::
-	text "The 2nd electric"
-	line "lock opened!"
+	text "Tweede elektrische" ; "The 2nd electric"
+	line "slot opende!" ; "lock opened!"
 
-	para "The motorized door"
-	line "opened!@"
+	para "De gemotoriseerde" ; "The motorized door"
+	line "deur opende!@" ; "opened!@"
 	text_end
 
 _VermilionGymTrashFailText::
-	text "Nope! There's"
-	line "only trash here."
-	cont "Hey! The electric"
-	cont "locks were reset!@"
+	text "Nope! Alleen afval" ; "Nope! There's"
+	line "hier." ; "only trash here."
+	cont "He! Het slot werd" ; "Hey! The electric"
+	cont "herstart!@" ; "locks were reset!@"
 	text_end
 
 _FoundHiddenItemText::
-	text "<PLAYER> found"
+	text "<PLAYER> vond" ; "<PLAYER> found"
 	line "@"
 	text_ram wNameBuffer
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _HiddenItemBagFullText::
-	text "But, <PLAYER> has"
-	line "no more room for"
-	cont "other items!"
+	text "Maar, <PLAYER>" ; "But, <PLAYER> has"
+	line "heeft geen plek" ; "no more room for"
+	cont "voor voorwerpen!" ; "other items!"
 	done
 
 _FoundHiddenCoinsText::
-	text "<PLAYER> found"
+	text "<PLAYER> vond" ; "<PLAYER> found"
 	line "@"
 	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " coins!@"
+	text " munten!@" ; " coins!@"
 	text_end
 
 _FoundHiddenCoins2Text::
-	text "<PLAYER> found"
+	text "<PLAYER> vond" ; "<PLAYER> found"
 	line "@"
 	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " coins!@"
+	text " munten!@" ; " coins!@"
 	text_end
 
 _DroppedHiddenCoinsText::
 	text_start
 
-	para "Oops! Dropped"
-	line "some coins!"
+	para "Oeps! Munten laten" ; "Oops! Dropped"
+	line "vallen!" ; "some coins!"
 	done
 
 _IndigoPlateauStatuesText1::
-	text "INDIGO PLATEAU"
+	text "INDIGO-PLATEAU" ; "INDIGO PLATEAU"
 	prompt
 
 _IndigoPlateauStatuesText2::
-	text "The ultimate goal"
-	line "of trainers!"
-	cont "#MON LEAGUE HQ"
+	text "Het ultieme doel" ; "The ultimate goal"
+	line "van trainers!" ; "of trainers!"
+	cont "#MON-LEAGUE HK" ; "#MON LEAGUE HQ"
 	done
 
 _IndigoPlateauStatuesText3::
-	text "The highest"
-	line "#MON authority"
-	cont "#MON LEAGUE HQ"
+	text "Hoogste #MON-" ; "The highest"
+	line "autoriteit" ; "#MON authority"
+	cont "#MON-LEAGUE HK" ; "#MON LEAGUE HQ"
 	done
 
 _PokemonBooksText::
-	text "Crammed full of"
-	line "#MON books!"
+	text "Volgepropt met" ; "Crammed full of"
+	line "#MON-boeken!" ; "#MON books!"
 	done
 
 _DiglettSculptureText::
-	text "It's a sculpture"
-	line "of DIGLETT."
+	text "Een standbeeld van" ; "It's a sculpture"
+	line "DIGLETT." ; "of DIGLETT."
 	done
 
 _ElevatorText::
-	text "This is an"
-	line "elevator."
+	text "Dit is een lift." ; "This is an"
 	done
 
 _TownMapText::
-	text "A TOWN MAP.@"
+	text "Een REGIOKAART.@" ; "A TOWN MAP.@"
 	text_end
 
 _PokemonStuffText::
-	text "Wow! Tons of"
-	line "#MON stuff!"
+	text "Wauw! Vol met" ; "Wow! Tons of"
+	line "#MON-spullen!" ; "#MON stuff!"
 	done
 
 _OutOfSafariBallsText::
-	text "PA: Ding-dong!"
+	text "INTERCOM: Ding-" ; "PA: Ding-dong!"
+	line "dong!"
 
-	para "You are out of"
-	line "SAFARI BALLs!"
+	para "Je SAFARIBALLEN" ; "You are out of"
+	line "zijn op!" ; "SAFARI BALLs!"
 	prompt
 
 _WildRanText::
-	text "Wild @"
+	text "Wilde @" ; "Wild @"
 	text_ram wEnemyMonNick
 	text_start
-	line "ran!"
+	line "vluchtte!" ; "ran!"
 	prompt
 
 _EnemyRanText::
-	text "Enemy @"
+	text "Vijand @" ; "Enemy @"
 	text_ram wEnemyMonNick
 	text_start
-	line "ran!"
+	line "vluchtte!" ; "ran!"
 	prompt
 
 _HurtByPoisonText::
-	text "<USER>'s"
-	line "hurt by poison!"
+	text "<USER>" ; "<USER>'s"
+	line "bezeerd door gif!" ; "hurt by poison!"
 	prompt
 
 _HurtByBurnText::
-	text "<USER>'s"
-	line "hurt by the burn!"
+	text "<USER>'s" ; "<USER>'s"
+	line "brandwond steekt!" ; "hurt by the burn!"
 	prompt
 
 _HurtByLeechSeedText::
-	text "LEECH SEED saps"
-	line "<USER>!"
+	text "ZUIGZAAD zit aan" ; "LEECH SEED saps"
+	line "<USER>!" ; "<USER>!"
 	prompt
 
 _EnemyMonFaintedText::
-	text "Enemy @"
+	text "Vijand @" ; "Enemy @"
 	text_ram wEnemyMonNick
 	text_start
-	line "fainted!"
+	line "viel flauw!" ; "fainted!"
 	prompt
 
 _MoneyForWinningText::
-	text "<PLAYER> got ¥@"
+	text "<PLAYER> had ¥@" ; "<PLAYER> got ¥@"
 	text_bcd wAmountMoneyWon, 3 | LEADING_ZEROES | LEFT_ALIGN
 	text_start
-	line "for winning!"
+	line "voor de winst!" ; "for winning!"
 	prompt
 
 _TrainerDefeatedText::
-	text "<PLAYER> defeated"
+	text "<PLAYER> versloeg" ; "<PLAYER> defeated"
 	line "@"
 	text_ram wTrainerName
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _PlayerMonFaintedText::
 	text_ram wBattleMonNick
 	text_start
-	line "fainted!"
+	line "viel flauw!" ; "fainted!"
 	prompt
 
 _UseNextMonText::
-	text "Use next #MON?"
+	text "Volgende #MON?" ; "Use next #MON?"
 	done
 
 _Rival1WinText::
@@ -895,203 +900,203 @@ _Rival1WinText::
 	prompt
 
 _PlayerBlackedOutText2::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
+	text "<PLAYER> heeft geen" ; "<PLAYER> is out of"
+	line "#MON meer!" ; "useable #MON!"
 
-	para "<PLAYER> blacked"
-	line "out!"
+	para "<PLAYER> is" ; "<PLAYER> blacked"
+	line "verslagen!" ; "out!"
 	prompt
 
 _LinkBattleLostText::
-	text "<PLAYER> lost to"
-	line "@"
+	text "<PLAYER> verloor" ; "<PLAYER> lost to"
+	line "van @" ; "@"
 	text_ram wTrainerName
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _TrainerAboutToUseText::
 	text_ram wTrainerName
-	text " is"
-	line "about to use"
-	cont "@"
+	text " kiest" ; " is"
+	line "zo @" ; "about to use"
 	text_ram wEnemyMonNick
-	text "!"
+	text "!" ; "!"
 
-	para "Will <PLAYER>"
-	line "change #MON?"
+	para "Wisselt <PLAYER>" ; "Will <PLAYER>"
+	line "van #MON?" ; "change #MON?"
 	done
 
 _TrainerSentOutText::
 	text_ram wTrainerName
-	text " sent"
-	line "out @"
+	text " stuurde" ; " sent"
+	line "@" ; "out @"
 	text_ram wEnemyMonNick
-	text "!"
+	text "!" ; "!"
 	done
 
 _NoWillText::
-	text "There's no will"
-	line "to fight!"
+	text "Kan niet meer" ; "There's no will"
+	line "vechten!" ; "to fight!"
 	prompt
 
 _CantEscapeText::
-	text "Can't escape!"
+	text "Ontsnappen kan" ; "Can't escape!"
+	line "niet!"
 	prompt
 
 _NoRunningText::
-	text "No! There's no"
-	line "running from a"
-	cont "trainer battle!"
+	text "Nee! Je kunt niet" ; "No! There's no"
+	line "vluchten bij een" ; "running from a"
+	cont "trainergevecht!" ; "trainer battle!"
 	prompt
 
 _GotAwayText::
-	text "Got away safely!"
+	text "Veilig gevlucht!" ; "Got away safely!"
 	prompt
 
 _ItemsCantBeUsedHereText::
-	text "Items can't be"
-	line "used here."
+	text "Voorwerpen hier" ; "Items can't be"
+	line "niet bruikbaar." ; "used here."
 	prompt
 
 _AlreadyOutText::
 	text_ram wBattleMonNick
-	text " is"
-	line "already out!"
+	text " is al" ; " is"
+	line "gekozen!" ; "already out!"
 	prompt
 
 _MoveNoPPText::
-	text "No PP left for"
-	line "this move!"
+	text "Geen PP meer voor" ; "No PP left for"
+	line "deze aanval!" ; "this move!"
 	prompt
 
 _MoveDisabledText::
-	text "The move is"
-	line "disabled!"
+	text "De aanval is" ; "The move is"
+	line "uitgeschakeld!" ; "disabled!"
 	prompt
 
 _NoMovesLeftText::
 	text_ram wBattleMonNick
-	text " has no"
-	line "moves left!"
+	text " heeft" ; " has no"
+	line "geen aanval meer!" ; "moves left!"
 	done
 
 _MultiHitText::
-	text "Hit the enemy"
+	text "Raakte de vijand" ; "Hit the enemy"
 	line "@"
 	text_decimal wPlayerNumHits, 1, 1
-	text " times!"
+	text " keer!" ; " times!"
 	prompt
 
 _ScaredText::
 	text_ram wBattleMonNick
-	text " is too"
-	line "scared to move!"
+	text " is te" ; " is too"
+	line "bang!" ; "scared to move!"
 	prompt
 
 _GetOutText::
-	text "GHOST: Get out..."
-	line "Get out..."
+	text "SPOOK: Ga weg..." ; "GHOST: Get out..."
+	line "Ga weg..." ; "Get out..."
 	prompt
 
 _FastAsleepText::
-	text "<USER>"
-	line "is fast asleep!"
+	text "<USER>" ; "<USER>"
+	line "is diep in slaap!" ; "is fast asleep!"
 	prompt
 
 _WokeUpText::
-	text "<USER>"
-	line "woke up!"
+	text "<USER>" ; "<USER>"
+	line "werd wakker!" ; "woke up!"
 	prompt
 
 _IsFrozenText::
-	text "<USER>"
-	line "is frozen solid!"
+	text "<USER>" ; "<USER>"
+	line "is bevroren!" ; "is frozen solid!"
 	prompt
 
 _FullyParalyzedText::
-	text "<USER>'s"
-	line "fully paralyzed!"
+	text "<USER>" ; "<USER>'s"
+	line "is verlamd!" ; "fully paralyzed!"
 	prompt
 
 _FlinchedText::
-	text "<USER>"
-	line "flinched!"
+	text "<USER>" ; "<USER>"
+	line "deinsde terug!" ; "flinched!"
 	prompt
 
 _MustRechargeText::
-	text "<USER>"
-	line "must recharge!"
+	text "<USER>" ; "<USER>"
+	line "moet opladen!" ; "must recharge!"
 	prompt
 
 _DisabledNoMoreText::
-	text "<USER>'s"
-	line "disabled no more!"
+	text "<USER>" ; "<USER>'s"
+	line "herstelt aanval!" ; "disabled no more!"
 	prompt
 
 _IsConfusedText::
-	text "<USER>"
-	line "is confused!"
+	text "<USER>" ; "<USER>"
+	line "is verward!" ; "is confused!"
 	prompt
 
 _HurtItselfText::
-	text "It hurt itself in"
-	line "its confusion!"
+	text "Deed zichzelf pijn" ; "It hurt itself in"
+	line "door verwarring!" ; "its confusion!"
 	prompt
 
 _ConfusedNoMoreText::
-	text "<USER>'s"
-	line "confused no more!"
+	text "<USER>" ; "<USER>'s"
+	line "weer bij zinnen!" ; "confused no more!"
 	prompt
 
 _SavingEnergyText::
-	text "<USER>"
-	line "is saving energy!"
+	text "<USER>" ; "<USER>"
+	line "laadt energie op!" ; "is saving energy!"
 	prompt
 
 _UnleashedEnergyText::
-	text "<USER>"
-	line "unleashed energy!"
+	text "<USER>" ; "<USER>"
+	line "laat energie los!" ; "unleashed energy!"
 	prompt
 
 _ThrashingAboutText::
-	text "<USER>'s"
-	line "thrashing about!"
+	text "<USER>" ; "<USER>'s"
+	line "trapt rond!" ; "thrashing about!"
 	done
 
 _AttackContinuesText::
-	text "<USER>'s"
-	line "attack continues!"
+	text "<USER>'s" ; "<USER>'s"
+	line "aanval zet voort!" ; "attack continues!"
 	done
 
 _CantMoveText::
-	text "<USER>"
-	line "can't move!"
+	text "<USER>" ; "<USER>"
+	line "kan niet bewegen!" ; "can't move!"
 	prompt
 
 _MoveIsDisabledText::
-	text "<USER>'s"
+	text "<USER>'s" ; "<USER>'s"
 	line "@"
 	text_ram wNameBuffer
-	text " is"
-	cont "disabled!"
+	text " is" ; " is"
+	cont "uitgeschakeld!" ; "disabled!"
 	prompt
 
 _ActorNameText::
-	text "<USER>@"
+	text "<USER>@" ; "<USER>@"
 	text_end
 
 _UsedMove1Text::
 	text_start
-	line "used @"
+	line "deed @" ; "used @"
 	text_end
 
 _UsedMove2Text::
 	text_start
-	line "used @"
+	line "deed @" ; "used @"
 	text_end
 
 _UsedInsteadText::
-	text "instead,"
+	text "in plaats," ; "instead,"
 	cont "@"
 	text_end
 
@@ -1100,692 +1105,691 @@ _MoveNameText::
 	text "@"
 
 _EndUsedMove1Text::
-	text "!"
+	text "!" ; "!"
 	done
 
 _EndUsedMove2Text::
-	text "!"
+	text "!" ; "!"
 	done
 
 _EndUsedMove3Text::
-	text "!"
+	text "!" ; "!"
 	done
 
 _EndUsedMove4Text::
-	text "!"
+	text "!" ; "!"
 	done
 
 _EndUsedMove5Text::
-	text "!"
+	text "!" ; "!"
 	done
 
 _AttackMissedText::
-	text "<USER>'s"
-	line "attack missed!"
+	text "<USER>'s" ; "<USER>'s"
+	line "aanval miste!" ; "attack missed!"
 	prompt
 
 _KeptGoingAndCrashedText::
-	text "<USER>"
-	line "kept going and"
-	cont "crashed!"
+	text "<USER>" ; "<USER>"
+	line "bleef gaan en" ; "kept going and"
+	cont "crashte!" ; "crashed!"
 	prompt
 
 _UnaffectedText::
-	text "<TARGET>'s"
-	line "unaffected!"
+	text "<TARGET>" ; "<TARGET>'s"
+	line "is onaangetast!" ; "unaffected!"
 	prompt
 
 _DoesntAffectMonText::
-	text "It doesn't affect"
-	line "<TARGET>!"
+	text "Geen effect op" ; "It doesn't affect"
+	line "<TARGET>!" ; "<TARGET>!"
 	prompt
 
 _CriticalHitText::
-	text "Critical hit!"
+	text "Een voltreffer!" ; "Critical hit!"
 	prompt
 
 _OHKOText::
-	text "One-hit KO!"
+	text "In één klap KO!" ; "One-hit KO!"
 	prompt
 
 _LoafingAroundText::
 	text_ram wBattleMonNick
-	text " is"
-	line "loafing around."
+	text "" ; " is"
+	line "slentert rond." ; "loafing around."
 	prompt
 
 _BeganToNapText::
 	text_ram wBattleMonNick
-	text " began"
-	line "to nap!"
+	text " begon" ; " began"
+	line "te dutten!" ; "to nap!"
 	prompt
 
 _WontObeyText::
 	text_ram wBattleMonNick
-	text " won't"
-	line "obey!"
+	text " wil" ; " won't"
+	line "niet luisteren!" ; "obey!"
 	prompt
 
 _TurnedAwayText::
 	text_ram wBattleMonNick
-	text " turned"
-	line "away!"
+	text " draaide" ; " turned"
+	line "weg!" ; "away!"
 	prompt
 
 _IgnoredOrdersText::
 	text_ram wBattleMonNick
 	text_start
-	line "ignored orders!"
+	line "negeerde je!" ; "ignored orders!"
 	prompt
 
 _SubstituteTookDamageText::
-	text "The SUBSTITUTE"
-	line "took damage for"
-	cont "<TARGET>!"
+	text "De VERVANGER nam" ; "The SUBSTITUTE"
+	line "schade voor" ; "took damage for"
+	cont "<TARGET>!" ; "<TARGET>!"
 	prompt
 
 _SubstituteBrokeText::
-	text "<TARGET>'s"
-	line "SUBSTITUTE broke!"
+	text "<TARGET>'s" ; "<TARGET>'s"
+	line "VERVANGER brak!" ; "SUBSTITUTE broke!"
 	prompt
 
 _BuildingRageText::
-	text "<USER>'s"
-	line "RAGE is building!"
+	text "<USER>" ; "<USER>'s"
+	line "wordt nog bozer!" ; "RAGE is building!"
 	prompt
 
 _MirrorMoveFailedText::
-	text "The MIRROR MOVE"
-	next "failed!"
+	text "SPIEGELZET" ; "The MIRROR MOVE"
+	next "mislukte!" ; "failed!"
 	prompt
 
 _HitXTimesText::
-	text "Hit @"
+	text "Raakt @" ; "Hit @"
 	text_decimal wEnemyNumHits, 1, 1
-	text " times!"
+	text " keer!" ; " times!"
 	prompt
 
 _GainedText::
 	text_ram wNameBuffer
-	text " gained"
+	text " kreeg" ; " gained"
 	line "@"
 	text_end
 
 _WithExpAllText::
-	text "with EXP.ALL,"
+	text "met EP-DELER" ; "with EXP.ALL,"
 	cont "@"
 	text_end
 
 _BoostedText::
-	text "a boosted"
+	text "een extra" ; "a boosted"
 	cont "@"
 	text_end
 
 _ExpPointsText::
 	text_decimal wExpAmountGained, 2, 4
-	text " EXP. Points!"
+	text " ERV-Punten!" ; " EXP. Points!"
 	prompt
 
 _GrewLevelText::
 	text_ram wNameBuffer
-	text " grew"
-	line "to level @"
+	text " groeide" ; " grew"
+	line "naar level @" ; "to level @"
 	text_decimal wCurEnemyLevel, 1, 3
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _WildMonAppearedText::
-	text "Wild @"
+	text "Wilde @" ; "Wild @"
 	text_ram wEnemyMonNick
 	text_start
-	line "appeared!"
+	line "verscheen!" ; "appeared!"
 	prompt
 
 _HookedMonAttackedText::
-	text "The hooked"
+	text "Opgeviste" ; "The hooked"
 	line "@"
 	text_ram wEnemyMonNick
 	text_start
-	cont "attacked!"
+	cont "viel aan!" ; "attacked!"
 	prompt
 
 _EnemyAppearedText::
 	text_ram wEnemyMonNick
 	text_start
-	line "appeared!"
+	line "verscheen!" ; "appeared!"
 	prompt
 
 _TrainerWantsToFightText::
 	text_ram wTrainerName
-	text " wants"
-	line "to fight!"
+	text " wil" ; " wants"
+	line "vechten!" ; "to fight!"
 	prompt
 
 _UnveiledGhostText::
-	text "SILPH SCOPE"
-	line "unveiled the"
-	cont "GHOST's identity!"
+	text "SILPH-KIJKER" ; "SILPH SCOPE"
+	line "onthulde wie het" ; "unveiled the"
+	cont "SPOOK is!" ; "GHOST's identity!"
 	prompt
 
 _GhostCantBeIDdText::
-	text "Darn! The GHOST"
-	line "can't be ID'd!"
+	text "Verdraaid! Spook" ; "Darn! The GHOST"
+	line "is onherkenbaar!" ; "can't be ID'd!"
 	prompt
 
 _GoText::
-	text "Go! @"
+	text "Ga! @" ; "Go! @"
 	text_end
 
 _DoItText::
-	text "Do it! @"
+	text "Doe het! @" ; "Do it! @"
 	text_end
 
 _GetmText::
-	text "Get'm! @"
+	text "Pak'm! @" ; "Get'm! @"
 	text_end
 
 _EnemysWeakText::
-	text "The enemy's weak!"
-	line "Get'm! @"
+	text "De vijand is zwak!" ; "The enemy's weak!"
+	line "Pak'm! @" ; "Get'm! @"
 	text_end
 
 _PlayerMon1Text::
 	text_ram wBattleMonNick
-	text "!"
+	text "!" ; "!"
 	done
 
 _PlayerMon2Text::
 	text_ram wBattleMonNick
-	text " @"
+	text "@" ; " @"
 	text_end
 
 _EnoughText::
-	text "enough!@"
+	text "genoeg!@" ; "enough!@"
 	text_end
 
 _OKExclamationText::
-	text "OK!@"
+	text "OK!@" ; "OK!@"
 	text_end
 
 _GoodText::
-	text "good!@"
+	text "goed!@" ; "good!@"
 	text_end
 
 _ComeBackText::
 	text_start
-	line "Come back!"
+	line "Kom terug!" ; "Come back!"
 	done
 
 _SuperEffectiveText::
-	text "It's super"
-	line "effective!"
+	text "Het is zeer" ; "It's super"
+	line "effectief!" ; "effective!"
 	prompt
 
 _NotVeryEffectiveText::
-	text "It's not very"
-	line "effective..."
+	text "Het is niet heel" ; "It's not very"
+	line "erg effectief..." ; "effective..."
 	prompt
 
 _SafariZoneEatingText::
-	text "Wild @"
+	text "Wilde @" ; "Wild @"
 	text_ram wEnemyMonNick
 	text_start
-	line "is eating!"
+	line "zit te eten!" ; "is eating!"
 	prompt
 
 _SafariZoneAngryText::
-	text "Wild @"
+	text "Wilde @" ; "Wild @"
 	text_ram wEnemyMonNick
 	text_start
-	line "is angry!"
+	line "is boos!" ; "is angry!"
 	prompt
 
 ; money related
 _PickUpPayDayMoneyText::
-	text "<PLAYER> picked up"
-	line "¥@"
+	text "<PLAYER> vond" ; "<PLAYER> picked up"
+	line "¥@" ; "¥@"
 	text_bcd wTotalPayDayMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _ClearSaveDataText::
-	text "Clear all saved"
-	line "data?"
+	text "Verwijder alle" ; "Clear all saved"
+	line "bewaarde data?" ; "data?"
 	done
 
 _WhichFloorText::
-	text "Which floor do"
-	line "you want? "
+	text "Welke verdieping" ; "Which floor do"
+	line "wil je heen? " ; "you want? "
 	done
 
 _PartyMenuNormalText::
-	text "Choose a #MON."
+	text "Kies een #MON." ; "Choose a #MON."
 	done
 
 _PartyMenuItemUseText::
-	text "Use item on which"
-	line "#MON?"
+	text "Welk voorwerp" ; "Use item on which"
+	line "voor #MON?" ; "#MON?"
 	done
 
 _PartyMenuBattleText::
-	text "Bring out which"
-	line "#MON?"
+	text "Welke #MON moet" ; "Bring out which"
+	line "naar buiten?" ; "#MON?"
 	done
 
 _PartyMenuUseTMText::
-	text "Use TM on which"
-	line "#MON?"
+	text "TM gebruiken op" ; "Use TM on which"
+	line "#MON?" ; "#MON?"
 	done
 
 _PartyMenuSwapMonText::
-	text "Move #MON"
-	line "where?"
+	text "#MON verhuizen" ; "Move #MON"
+	line "naar waar?" ; "where?"
 	done
 
 _PotionText::
 	text_ram wNameBuffer
 	text_start
-	line "recovered by @"
+	line "herstelde met @" ; "recovered by @"
 	text_decimal wHPBarHPDifference, 2, 3
-	text "!"
+	text "!" ; "!"
 	done
 
 _AntidoteText::
 	text_ram wNameBuffer
-	text " was"
-	line "cured of poison!"
+	text " is" ; " was"
+	line "genezen van gif!" ; "cured of poison!"
 	done
 
 _ParlyzHealText::
 	text_ram wNameBuffer
-	text "'s"
-	line "rid of paralysis!"
+	text " is" ; "'s"
+	line "niet meer verlamd!" ; "rid of paralysis!"
 	done
 
 _BurnHealText::
 	text_ram wNameBuffer
-	text "'s"
-	line "burn was healed!"
+	text "'s" ; "'s"
+	line "verbranding genas!" ; "burn was healed!"
 	done
 
 _IceHealText::
 	text_ram wNameBuffer
-	text " was"
-	line "defrosted!"
+	text " werd" ; " was"
+	line "ontdooid!" ; "defrosted!"
 	done
 
 _AwakeningText::
 	text_ram wNameBuffer
 	text_start
-	line "woke up!"
+	line "werd wakker!" ; "woke up!"
 	done
 
 _FullHealText::
 	text_ram wNameBuffer
-	text "'s"
-	line "health returned!"
+	text "'s" ; "'s"
+	line "herstelde zich!" ; "health returned!"
 	done
 
 _ReviveText::
 	text_ram wNameBuffer
 	text_start
-	line "is revitalized!"
+	line "werd opgewerkt!" ; "is revitalized!"
 	done
 
 _RareCandyText::
 	text_ram wNameBuffer
-	text " grew"
-	line "to level @"
+	text " groeide" ; " grew"
+	line "naar level @" ; "to level @"
 	text_decimal wCurEnemyLevel, 1, 3
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _TurnedOnPC1Text::
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER> zette de" ; "<PLAYER> turned on"
+	line "PC aan." ; "the PC."
 	prompt
 
 _AccessedBillsPCText::
-	text "Accessed BILL's"
-	line "PC."
+	text "Logde in op BILL's" ; "Accessed BILL's"
+	line "PC." ; "PC."
 
-	para "Accessed #MON"
-	line "Storage System."
+	para "Opende #MON-" ; "Accessed #MON"
+	line "opslagsysteem." ; "Storage System."
 	prompt
 
 _AccessedSomeonesPCText::
-	text "Accessed someone's"
-	line "PC."
+	text "Logde in op" ; "Accessed someone's"
+	line "iemand's PC." ; "PC."
 
-	para "Accessed #MON"
-	line "Storage System."
+	para "Opende #MON-" ; "Accessed #MON"
+	line "opslagsysteem." ; "Storage System."
 	prompt
 
 _AccessedMyPCText::
-	text "Accessed my PC."
+	text "Logde in op PC." ; "Accessed my PC."
 
-	para "Accessed Item"
-	line "Storage System."
+	para "Opende voorwerp-" ; "Accessed Item"
+	line "opslagsysteem." ; "Storage System."
 	prompt
 
 _TurnedOnPC2Text::
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER> zette de" ; "<PLAYER> turned on"
+	line "PC aan." ; "the PC."
 	prompt
 
 _WhatDoYouWantText::
-	text "What do you want"
-	line "to do?"
+	text "Wat wil je gaan" ; "What do you want"
+	line "doen?" ; "to do?"
 	done
 
 _WhatToDepositText::
-	text "What do you want"
-	line "to deposit?"
+	text "Wat wil je" ; "What do you want"
+	line "opslaan?" ; "to deposit?"
 	done
 
 _DepositHowManyText::
-	text "How many?"
+	text "Hoeveel?" ; "How many?"
 	done
 
 _ItemWasStoredText::
 	text_ram wNameBuffer
-	text " was"
-	line "stored via PC."
+	text " werd" ; " was"
+	line "bewaard via PC." ; "stored via PC."
 	prompt
 
 _NothingToDepositText::
-	text "You have nothing"
-	line "to deposit."
+	text "Je hebt niks om te" ; "You have nothing"
+	line "bewaren." ; "to deposit."
 	prompt
 
 _NoRoomToStoreText::
-	text "No room left to"
-	line "store items."
+	text "Geen plek meer" ; "No room left to"
+	line "voor voorwerpen." ; "store items."
 	prompt
 
 _WhatToWithdrawText::
-	text "What do you want"
-	line "to withdraw?"
+	text "Wat wil je" ; "What do you want"
+	line "ophalen?" ; "to withdraw?"
 	done
 
 _WithdrawHowManyText::
-	text "How many?"
+	text "Hoeveel?" ; "How many?"
 	done
 
 _WithdrewItemText::
-	text "Withdrew"
+	text "Haalde" ; "Withdrew"
 	line "@"
 	text_ram wNameBuffer
-	text "."
+	text " op." ; "."
 	prompt
 
 _NothingStoredText::
-	text "There is nothing"
-	line "stored."
+	text "Er is niks" ; "There is nothing"
+	line "opgeslagen." ; "stored."
 	prompt
 
 _CantCarryMoreText::
-	text "You can't carry"
-	line "any more items."
+	text "Je kunt niet meer" ; "You can't carry"
+	line "bij je dragen." ; "any more items."
 	prompt
 
 _WhatToTossText::
-	text "What do you want"
-	line "to toss away?"
+	text "Wat wil je" ; "What do you want"
+	line "weggooien?" ; "to toss away?"
 	done
 
 _TossHowManyText::
-	text "How many?"
+	text "Hoeveel?" ; "How many?"
 	done
 
 _AccessedHoFPCText::
-	text "Accessed #MON"
-	line "LEAGUE's site."
+	text "Bezocht website" ; "Accessed #MON"
+	line "#MON-LEAGUE." ; "LEAGUE's site."
 
-	para "Accessed the HALL"
-	line "OF FAME List."
+	para "Bezocht ERELIJST." ; "Accessed the HALL"
 	prompt
 
 _SwitchOnText::
-	text "Switch on!"
+	text "Schakelaar aan!" ; "Switch on!"
 	prompt
 
 _WhatText::
-	text "What?"
+	text "Wat?" ; "What?"
 	done
 
 _DepositWhichMonText::
-	text "Deposit which"
+	text "Stort welke" ; "Deposit which"
 	line "#MON?" ; "#MON?"
 	done
 
 _MonWasStoredText::
 	text_ram wStringBuffer
-	text " was"
-	line "stored in Box @"
+	text " bewaard" ; " was"
+	line "in Box @" ; "stored in Box @"
 	text_ram wBoxNumString
-	text "."
+	text "." ; "."
 	prompt
 
 _CantDepositLastMonText::
-	text "You can't deposit"
-	line "the last #MON!"
+	text "Laatste #MON is" ; "You can't deposit"
+	line "niet te storten!" ; "the last #MON!"
 	prompt
 
 _BoxFullText::
-	text "Oops! This Box is"
-	line "full of #MON."
+	text "Oeps! Deze Box zit" ; "Oops! This Box is"
+	line "vol met #MON." ; "full of #MON."
 	prompt
 
 _MonIsTakenOutText::
 	text_ram wStringBuffer
-	text " is"
-	line "taken out."
-	cont "Got @"
+	text " is" ; " is"
+	line "weggehaald." ; "taken out."
+	cont "Kreeg @" ; "Got @"
 	text_ram wStringBuffer
-	text "."
+	text "." ; "."
 	prompt
 
 _NoMonText::
-	text "What? There are"
-	line "no #MON here!"
+	text "Wat? Er zijn hier" ; "What? There are"
+	line "geen #MON!" ; "no #MON here!"
 	prompt
 
 _CantTakeMonText::
-	text "You can't take"
-	line "any more #MON."
+	text "Je kunt niet meer" ; "You can't take"
+	line "#MON ophalen." ; "any more #MON."
 
-	para "Deposit #MON"
-	line "first."
+	para "Stort eerst een" ; "Deposit #MON"
+	line "#MON." ; "first."
 	prompt
 
 _ReleaseWhichMonText::
-	text "Release which"
-	line "#MON?"
+	text "Welke #MON" ; "Release which"
+	line "loslaten?" ; "#MON?"
 	done
 
 _OnceReleasedText::
-	text "Once released,"
+	text "Doe je dit, dan is" ; "Once released,"
 	line "@"
 	text_ram wStringBuffer
-	text " is"
-	cont "gone forever. OK?"
+	text " voor" ; " is"
+	cont "altijd weg. OK?" ; "gone forever. OK?"
 	done
 
 _MonWasReleasedText::
 	text_ram wStringBuffer
-	text " was"
-	line "released outside."
-	cont "Bye @"
+	text " werd" ; " was"
+	line "vrijgelaten." ; "released outside."
+	cont "Doei @" ; "Bye @"
 	text_ram wStringBuffer
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _RequireCoinCaseText::
-	text "A COIN CASE is"
-	line "required!@"
+	text "Een GELDKISTJE is" ; "A COIN CASE is"
+	line "vereist!@" ; "required!@"
 	text_end
 
 _ExchangeCoinsForPrizesText::
-	text "We exchange your"
-	line "coins for prizes."
+	text "Ruil hier munten" ; "We exchange your"
+	line "voor prijzen." ; "coins for prizes."
 	prompt
 
 _WhichPrizeText::
-	text "Which prize do"
-	line "you want?"
+	text "Welke prijs wil je" ; "Which prize do"
+	line "hebben?" ; "you want?"
 	done
 
 _HereYouGoText::
-	text "Here you go!@"
+	text "Alsjeblieft!@" ; "Here you go!@"
 	text_end
 
 _SoYouWantPrizeText::
-	text "So, you want"
+	text "Dus, jij wil" ; "So, you want"
 	line "@"
 	text_ram wNameBuffer
-	text "?"
+	text "?" ; "?"
 	done
 
 _SorryNeedMoreCoinsText::
-	text "Sorry, you need"
-	line "more coins.@"
+	text "Sorry, je hebt" ; "Sorry, you need"
+	line "meer munten nodig.@" ; "more coins.@"
 	text_end
 
 _OopsYouDontHaveEnoughRoomText::
-	text "Oops! You don't"
-	line "have enough room.@"
+	text "Oeps! Je hebt niet" ; "Oops! You don't"
+	line "genoeg plek.@" ; "have enough room.@"
 	text_end
 
 _OhFineThenText::
-	text "Oh, fine then.@"
+	text "Oh, prima hoor.@" ; "Oh, fine then.@"
 	text_end
 
 _GetDexRatedText::
-	text "Want to get your"
-	line "#DEX rated?"
+	text "Je #DEX laten" ; "Want to get your"
+	line "beoordelen?" ; "#DEX rated?"
 	done
 
 _ClosedOaksPCText::
-	text "Closed link to"
-	line "PROF.OAK's PC.@"
+	text "Sloot link met" ; "Closed link to"
+	line "PROF.OAK's PC.@" ; "PROF.OAK's PC.@"
 	text_end
 
 _AccessedOaksPCText::
-	text "Accessed PROF."
-	line "OAK's PC."
+	text "Ingelogd op" ; "Accessed PROF."
+	line "PROF.OAK's PC." ; "OAK's PC."
 
-	para "Accessed #DEX"
-	line "Rating System."
+	para "Binnen op #DEX-" ; "Accessed #DEX"
+	line "beordeler." ; "Rating System."
 	prompt
 
 _WhereWouldYouLikeText::
-	text "Where would you"
-	line "like to go?"
+	text "Waar wil je " ; "Where would you"
+	line "naartoe?" ; "like to go?"
 	done
 
 _PleaseWaitText::
-	text "OK, please wait"
-	line "just a moment."
+	text "OK, wacht een" ; "OK, please wait"
+	line "ogenblik." ; "just a moment."
 	done
 
 _LinkCanceledText::
-	text "The link was"
-	line "canceled."
+	text "De link werd" ; "The link was"
+	line "geannuleerd." ; "canceled."
 	done
 
 _OakSpeechText1::
-	text "Hello there!"
-	line "Welcome to the"
-	cont "world of #MON!"
+	text "Hallo daar! Welkom" ; "Hello there!"
+	line "in de wereld van" ; "Welcome to the"
+	cont "#MON!" ; "world of #MON!"
 
-	para "My name is OAK!"
-	line "People call me"
-	cont "the #MON PROF!"
+	para "Ik ben OAK! Ze" ; "My name is OAK!"
+	line "noemen me ook wel" ; "People call me"
+	cont "de #MON PROF!" ; "the #MON PROF!"
 	prompt
 
 _OakSpeechText2A::
-	text "This world is"
-	line "inhabited by"
-	cont "creatures called"
-	cont "#MON!@"
+	text "In deze wereld" ; "This world is"
+	line "vind je wezens" ; "inhabited by"
+	cont "die we #MON" ; "creatures called"
+	cont "noemen.@" ; "#MON!@"
 	text_end
 
 _OakSpeechText2B::
 	text_start
 
-	para "For some people,"
-	line "#MON are"
-	cont "pets. Others use"
-	cont "them for fights."
+	para "Voor sommigen zijn" ; "For some people,"
+	line "het huisdieren." ; "#MON are"
+	cont "Anderen vechten" ; "pets. Others use"
+	cont "ermee." ; "them for fights."
 
-	para "Myself..."
+	para "En ik..." ; "Myself..."
 
-	para "I study #MON"
-	line "as a profession."
+	para "Ik bestudeer ze" ; "I study #MON"
+	line "voor mijn werk." ; "as a profession."
 	prompt
 
 _IntroducePlayerText::
-	text "First, what is"
-	line "your name?"
+	text "Maar eerst, hoe" ; "First, what is"
+	line "heet je?" ; "your name?"
 	prompt
 
 _IntroduceRivalText::
-	text "This is my grand-"
-	line "son. He's been"
-	cont "your rival since"
-	cont "you were a baby."
+	text "Dit is mijn" ; "This is my grand-"
+	line "kleinzoon. Jullie" ; "son. He's been"
+	cont "zijn al jarenlang" ; "your rival since"
+	cont "elkaars rivalen." ; "you were a baby."
 
-	para "...Erm, what is"
-	line "his name again?"
+	para "...Erm, hoe heet" ; "...Erm, what is"
+	line "hij ook alweer?" ; "his name again?"
 	prompt
 
 _OakSpeechText3::
-	text "<PLAYER>!"
+	text "<PLAYER>!" ; "<PLAYER>!"
 
-	para "Your very own"
-	line "#MON legend is"
-	cont "about to unfold!"
+	para "Jouw eigen" ; "Your very own"
+	line "#MON-legende" ; "#MON legend is"
+	cont "gaat beginnen!" ; "about to unfold!"
 
-	para "A world of dreams"
-	line "and adventures"
-	cont "with #MON"
-	cont "awaits! Let's go!"
+	para "Een wereld vol" ; "A world of dreams"
+	line "dromen en" ; "and adventures"
+	cont "avonturen wacht" ; "with #MON"
+	cont "op je! Kom!" ; "awaits! Let's go!"
 	done
 
 _DoYouWantToNicknameText::
-	text "Do you want to"
-	line "give a nickname"
-	cont "to @"
+	text "Wil je een bijnaam" ; "Do you want to"
+	line "geven aan je" ; "give a nickname"
+	cont "@" ; "to @"
 	text_ram wNameBuffer
-	text "?"
+	text "?" ; "?"
 	done
 
 _YourNameIsText::
-	text "Right! So your"
-	line "name is <PLAYER>!"
+	text "Juist! Dus jij" ; "Right! So your"
+	line "heet <PLAYER>!" ; "name is <PLAYER>!"
 	prompt
 
 _HisNameIsText::
-	text "That's right! I"
-	line "remember now! His"
-	cont "name is <RIVAL>!"
+	text "Oh ja, ik weet het" ; "That's right! I"
+	line "weer! Zijn naam" ; "remember now! His"
+	cont "is <RIVAL>!" ; "name is <RIVAL>!"
 	prompt
 
 _WillBeTradedText::
 	text_ram wNameOfPlayerMonToBeTraded
-	text " and"
+	text " en" ; " and"
 	line "@"
 	text_ram wNameBuffer
-	text " will"
-	cont "be traded."
+	text " worden" ; " will"
+	cont "geruild." ; "be traded."
 	done
 
 _TextIDErrorText::
 	text_decimal hTextID, 1, 2
-	text " ERROR."
+	text " ERROR." ; " ERROR."
 	done
 
 _ContCharText::
-	text "<_CONT>@"
+	text "<_CONT>@" ; "<_CONT>@"
 	text_end

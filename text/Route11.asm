@@ -1,133 +1,133 @@
 _Route11Gambler1BattleText::
-	text "Win, lose or draw!"
+	text "Win of verlies!" ; "Win, lose or draw!"
 	done
 
 _Route11Gambler1EndBattleText::
-	text "Atcha!"
-	line "Didn't go my way!"
+	text "Oei! Dat ging niet" ; "Atcha!"
+	line "hoe ik wilde!" ; "Didn't go my way!"
 	prompt
 
 _Route11Gambler1AfterBattleText::
-	text "#MON is life!"
-	line "And to live is to"
-	cont "gamble!"
+	text "#MON is leven!" ; "#MON is life!"
+	line "En leven is" ; "And to live is to"
+	cont "gokken!" ; "gamble!"
 	done
 
 _Route11Gambler2BattleText::
-	text "Competition! I"
-	line "can't get enough!"
+	text "Competitie! Ik" ; "Competition! I"
+	line "krijg niet genoeg!" ; "can't get enough!"
 	done
 
 _Route11Gambler2EndBattleText::
-	text "I had"
-	line "a chance!"
+	text "Ik had" ; "I had"
+	line "een kans!" ; "a chance!"
 	prompt
 
 _Route11Gambler2AfterBattleText::
-	text "You can't be a"
-	line "coward in the"
-	cont "world of #MON!"
+	text "Je kan geen mietje" ; "You can't be a"
+	line "zijn in de wereld" ; "coward in the"
+	cont "van #MON!" ; "world of #MON!"
 	done
 
 _Route11Youngster1BattleText::
-	text "Let's go, but"
-	line "don't cheat!"
+	text "Begin, maar niet" ; "Let's go, but"
+	line "valsspelen!" ; "don't cheat!"
 	done
 
 _Route11Youngster1EndBattleText::
-	text "Huh?"
-	line "That's not right!"
+	text "Hè?" ; "Huh?"
+	line "Dat klopt niet!" ; "That's not right!"
 	prompt
 
 _Route11Youngster1AfterBattleText::
-	text "I did my best! I"
-	line "have no regrets!"
+	text "Ik deed mijn best!" ; "I did my best! I"
+	line "Ik heb geen spijt!" ; "have no regrets!"
 	done
 
 _Route11SuperNerd1BattleText::
-	text "Careful!"
-	line "I'm laying down"
-	cont "some cables!"
+	text "Voorzichtig!" ; "Careful!"
+	line "Ik leg enkele" ; "I'm laying down"
+	cont "kabels neer!" ; "some cables!"
 	done
 
 _Route11SuperNerd1EndBattleText::
-	text "That"
-	line "was electric!"
+	text "Dat was" ; "That"
+	line "elektrisch!" ; "was electric!"
 	prompt
 
 _Route11SuperNerd1AfterBattleText::
-	text "Spread the word"
-	line "to save energy!"
+	text "Zegt het voort:" ; "Spread the word"
+	line "bespaar energie!" ; "to save energy!"
 	done
 
 _Route11Youngster2BattleText::
-	text "I just became a"
-	line "trainer! But, I"
-	cont "think I can win!"
+	text "Ik ben pas net" ; "I just became a"
+	line "trainer! Maar, ik" ; "trainer! But, I"
+	cont "kan vast winnen!" ; "think I can win!"
 	done
 
 _Route11Youngster2EndBattleText::
-	text "My"
-	line "#MON couldn't!"
+	text "Mijn #MON" ; "My"
+	line "konden het niet!" ; "#MON couldn't!"
 	prompt
 
 _Route11Youngster2AfterBattleText5::
-	text "What do you want?"
-	line "Leave me alone!"
+	text "Wat moet je?" ; "What do you want?"
+	line "Laat me met rust!" ; "Leave me alone!"
 	done
 
 _Route11Gambler3BattleText::
-	text "Fwahaha! I have"
-	line "never lost!"
+	text "Hahaha! Ik heb nog" ; "Fwahaha! I have"
+	line "nooit verloren!" ; "never lost!"
 	done
 
 _Route11Gambler3EndBattleText::
-	text "My"
-	line "first loss!"
+	text "Mijn eerste" ; "My"
+	line "verlies!" ; "first loss!"
 	prompt
 
 _Route11Gambler3AfterBattleText::
-	text "Luck of the draw!"
-	line "Just luck!"
+	text "Kwestie van geluk!" ; "Luck of the draw!"
+	line "Puur geluk!" ; "Just luck!"
 	done
 
 _Route11Gambler4BattleText::
-	text "I have never won"
-	line "before..."
+	text "Ik heb nog nooit" ; "I have never won"
+	line "eerder gewonnen..." ; "before..."
 	done
 
 _Route11Gambler4EndBattleText::
-	text "I saw"
-	line "this coming..."
+	text "Dit zag ik" ; "I saw"
+	line "aankomen..." ; "this coming..."
 	prompt
 
 _Route11Gambler4AfterBattleText::
-	text "It's just luck."
-	line "Luck of the draw."
+	text "Slechts geluk." ; "It's just luck."
+	line "Kwestie van geluk." ; "Luck of the draw."
 	done
 
 _Route11Youngster3BattleText::
-	text "I'm the best in"
-	line "my class!"
+	text "Ik ben de beste" ; "I'm the best in"
+	line "in mijn klas!" ; "my class!"
 	done
 
 _Route11Youngster3EndBattleText::
-	text "Darn!"
-	line "I need to make my"
-	cont "#MON stronger!"
+	text "Verdorie! Ik" ; "Darn!"
+	line "moet mijn #MON" ; "I need to make my"
+	cont "sterker maken!" ; "#MON stronger!"
 	prompt
 
 _Route11Youngster3AfterBattleText::
-	text "There's a fat"
-	line "#MON that"
-	cont "comes down from"
-	cont "the mountains."
+	text "Er is een dikke" ; "There's a fat"
+	line "#MON die uit" ; "#MON that"
+	cont "de bergen naar" ; "comes down from"
+	cont "beneden komt." ; "the mountains."
 
-	para "It's strong if"
-	line "you can get it."
+	para "Sterk, als je deze" ; "It's strong if"
+	line "te pakken krijgt." ; "you can get it."
 	done
 
 _Route11SuperNerd2BattleText::
-	text "Watch out for"
-	line "live wires!"
+	text "Kijk uit voor dra-" ; "Watch out for"
+	line "den met stroom!" ; "live wires!"
 	done

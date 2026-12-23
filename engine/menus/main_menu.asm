@@ -341,18 +341,18 @@ SpecialEnterMap::
 	jp EnterMap
 
 ContinueText:
-	db "CONTINUE"
+	db "VERDER" ; "CONTINUE"
 	next ""
 	; fallthrough
 
 NewGameText:
-	db   "NEW GAME"
-	next "OPTION@"
+	db   "NIEUW SPEL" ; "NEW GAME"
+	next "OPTIES@" ; "OPTION@"
 
 CableClubOptionsText:
-	db   "TRADE CENTER"
-	next "COLOSSEUM"
-	next "CANCEL@"
+	db   "RUILCENTRUM" ; "TRADE CENTER"
+	next "COLOSSEUM" ; "COLOSSEUM"
+	next "ANNULEER@" ; "CANCEL@"
 
 DisplayContinueGameInfo:
 	xor a
@@ -435,10 +435,10 @@ PrintPlayTime:
 	jp PrintNumber
 
 SaveScreenInfoText:
-	db   "PLAYER"
-	next "BADGES    "
-	next "#DEX    "
-	next "TIME@"
+	db   "SPELER" ; "PLAYER"
+	next "BADGES" ; "BADGES    "
+	next "#DEX    " ; "#DEX    "
+	next "TIJD@" ; "TIME@"
 
 DisplayOptionMenu:
 	hlcoord 0, 0
@@ -595,19 +595,19 @@ DisplayOptionMenu:
 	jp .eraseOldMenuCursor
 
 TextSpeedOptionText:
-	db   "TEXT SPEED"
-	next " FAST  MEDIUM SLOW@"
+	db   "TEKSTSNELH." ; "TEXT SPEED"
+	next "SNEL  MID  TRAAG@" ; " FAST  MEDIUM SLOW@"
 
 BattleAnimationOptionText:
-	db   "BATTLE ANIMATION"
-	next " ON       OFF@"
+	db   "VECHTANIMATIE" ; "BATTLE ANIMATION"
+	next "AAN     UIT@" ; " ON       OFF@"
 
 BattleStyleOptionText:
-	db   "BATTLE STYLE"
-	next " SHIFT    SET@"
+	db   "VECHTSTIJL" ; "BATTLE STYLE"
+	next "WISSEL  VAST@" ; " SHIFT    SET@"
 
 OptionMenuCancelText:
-	db "CANCEL@"
+	db "SLUIT@" ; "CANCEL@"
 
 ; sets the options variable according to the current placement of the menu cursors in the options menu
 SetOptionsFromCursorPositions:

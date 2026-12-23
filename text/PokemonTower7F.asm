@@ -1,78 +1,78 @@
 _PokemonTower7FMrFujiRescueText::
-	text "MR.FUJI: Heh? You"
-	line "came to save me?"
+	text "MR.FUJI: Heh? Je" ; "MR.FUJI: Heh? You"
+	line "komt me redden?" ; "came to save me?"
 
-	para "Thank you. But, I"
-	line "came here of my"
-	cont "own free will."
+	para "Bedankt. Maar ik" ; "Thank you. But, I"
+	line "was hier uit mijn" ; "came here of my"
+	cont "eigen overweging." ; "own free will."
 
-	para "I came to calm"
-	line "the soul of"
-	cont "CUBONE's mother."
+	para "Ik wilde de ziel" ; "I came to calm"
+	line "van CUBONEs moe-" ; "the soul of"
+	cont "der kalmeren." ; "CUBONE's mother."
 
-	para "I think MAROWAK's"
-	line "spirit has gone"
-	cont "to the afterlife."
+	para "Ik denk dat de" ; "I think MAROWAK's"
+	line "ziel van MAROWAK" ; "spirit has gone"
+	cont "vertrokken is." ; "to the afterlife."
 
-	para "I must thank you"
-	line "for your kind"
-	cont "concern!"
+	para "Het is heel aardig" ; "I must thank you"
+	line "dat je bezorgd om" ; "for your kind"
+	cont "me was!" ; "concern!"
 
-	para "Follow me to my"
-	line "home, #MON"
-	cont "HOUSE at the foot"
-	cont "of this tower."
+	para "Volg me maar naar" ; "Follow me to my"
+	line "mijn huis, het" ; "home, #MON"
+	cont "#MONHUIS om" ; "HOUSE at the foot"
+	cont "de hoek." ; "of this tower."
 	done
 
 _PokemonTower7FRocket1BattleText::
-	text "What do you want?"
-	line "Why are you here?"
+	text "Wat doe je hier?" ; "What do you want?"
+	line "En waarom? Vertel!" ; "Why are you here?"
 	done
 
 _PokemonTower7FRocket1EndBattleText::
-	text "I give up!"
+	text "Ik geef 't op!" ; "I give up!"
 	prompt
 
 _PokemonTower7FRocket1AfterBattleText::
-	text "I'm not going to"
-	line "forget this!"
+	text "Ik zal dit niet" ; "I'm not going to"
+	line "snel vergeten!" ; "forget this!"
 	done
 
 _PokemonTower7FRocket2BattleText::
-	text "This old guy came"
-	line "and complained"
-	cont "about us harming"
-	cont "useless #MON!"
+	text "Die ouwe knar kwam" ; "This old guy came"
+	line "om te zeuren over" ; "and complained"
+	cont "onze omgang met" ; "about us harming"
+	cont "zwakke #MON!" ; "useless #MON!"
 
-	para "We're talking it"
-	line "over as adults!"
+	para "We praten erover" ; "We're talking it"
+	line "van man tot man!" ; "over as adults!"
 	done
 
 _PokemonTower7FRocket2EndBattleText::
-	text "Please!"
-	line "No more!"
+	text "Alsjeblieft!" ; "Please!"
+	line "Hou op!" ; "No more!"
 	prompt
 
 _PokemonTower7FRocket2AfterBattleText::
-	text "#MON are only"
-	line "good for making"
-	cont "money!"
+	text "#MON zijn enkel" ; "#MON are only"
+	line "goed om geld mee" ; "good for making"
+	cont "te verdienen!" ; "money!"
 
-	para "Stay out of our"
-	line "business!"
+	para "We gaan ons werk" ; "Stay out of our"
+	line "niet opgeven!" ; "business!"
 	done
 
 _PokemonTower7FRocket3BattleText::
-	text "You're not saving"
-	line "anyone, kid!"
+	text "Jij gaat niemand" ; "You're not saving"
+	line "redden, ettertje!" ; "anyone, kid!"
 	done
 
 _PokemonTower7FRocket3EndBattleText::
-	text "Don't"
-	line "fight us ROCKETs!"
+	text "Met ROCKET valt" ; "Don't"
+	line "niet te sollen!" ; "fight us ROCKETs!"
 	prompt
 
 _PokemonTower7FRocket3AfterBattleText::
-	text "You're not getting"
-	line "away with this!"
+	text "Jij komt hier mooi" ; "You're not getting"
+	line "niet mee weg!" ; "away with this!"
 	done

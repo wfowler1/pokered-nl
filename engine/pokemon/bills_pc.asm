@@ -339,11 +339,11 @@ DisplayMonListMenu:
 	ret
 
 BillsPCMenuText:
-	db   "WITHDRAW <PKMN>"
-	next "DEPOSIT <PKMN>"
-	next "RELEASE <PKMN>"
-	next "CHANGE BOX"
-	next "SEE YA!"
+	db   "STORT <PKMN>" ; "WITHDRAW <PKMN>"
+	next "HAAL <PKMN>" ; "DEPOSIT <PKMN>"
+	next "LOSLATEN <PKMN>" ; "RELEASE <PKMN>"
+	next "WISSEL BOX" ; "CHANGE BOX"
+	next "Spreek je!" ; "SEE YA!"
 	db "@"
 
 BoxNoPCText:

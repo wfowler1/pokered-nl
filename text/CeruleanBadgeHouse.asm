@@ -1,97 +1,97 @@
 _CeruleanBadgeHouseMiddleAgedManText::
-	text "#MON BADGEs"
-	line "are owned only by"
-	cont "skilled trainers."
+	text "Alleen de sterkste" ; "#MON BADGEs"
+	line "trainers hebben" ; "are owned only by"
+	cont "#MON-BADGEs." ; "skilled trainers."
 
-	para "I see you have"
-	line "at least one."
+	para "Jij hebt er op z'n" ; "I see you have"
+	line "minst één zie ik." ; "at least one."
 
-	para "Those BADGEs have"
-	line "amazing secrets!"
+	para "Die BADGEs hebben" ; "Those BADGEs have"
+	line "speciale gaves!" ; "amazing secrets!"
 	prompt
 
 _CeruleanBadgeHouseMiddleAgedManWhichBadgeText::
-	text "Now then..."
+	text "Eens even zien..." ; "Now then..."
 
-	para "Which of the 8"
-	line "BADGEs should I"
-	cont "describe?"
+	para "Welke van de 8" ; "Which of the 8"
+	line "BADGEs zal ik nu" ; "BADGEs should I"
+	cont "eens omschrijven?" ; "describe?"
 	done
 
 _CeruleanBadgeHouseMiddleAgedManVisitAnyTimeText::
-	text "Come visit me any"
-	line "time you wish."
+	text "Kom gerust nog" ; "Come visit me any"
+	line "eens langs." ; "time you wish."
 	done
 
 _CeruleanBadgeHouseBoulderBadgeText::
-	text "The ATTACK of all"
-	line "#MON increases"
-	cont "a little bit."
+	text "De AANVAL van alle" ; "The ATTACK of all"
+	line "#MON stijgt" ; "#MON increases"
+	cont "een klein beetje." ; "a little bit."
 
-	para "It also lets you"
-	line "use FLASH any"
-	cont "time you desire."
+	para "Je kunt ermee ook" ; "It also lets you"
+	line "overal de aanval" ; "use FLASH any"
+	cont "FLITS gebruiken." ; "time you desire."
 	prompt
 
 _CeruleanBadgeHouseCascadeBadgeText::
-	text "#MON up to L30"
-	line "will obey you."
+	text "#MON tot L30" ; "#MON up to L30"
+	line "gehoorzamen je." ; "will obey you."
 
-	para "Any higher, they"
-	line "become unruly!"
+	para "Ga erboven, en ze" ; "Any higher, they"
+	line "worden onrustig!" ; "become unruly!"
 
-	para "It also lets you"
-	line "use CUT outside"
-	cont "of battle."
+	para "Je kunt ermee ook" ; "It also lets you"
+	line "buiten gevechten" ; "use CUT outside"
+	cont "boompjes SNIJDEN." ; "of battle."
 	prompt
 
 _CeruleanBadgeHouseThunderBadgeText::
-	text "The SPEED of all"
-	line "#MON increases"
-	cont "a little bit."
+	text "De SNELHEID van" ; "The SPEED of all"
+	line "alle #MON gaat" ; "#MON increases"
+	cont "hiermee omhoog." ; "a little bit."
 
-	para "It also lets you"
-	line "use FLY outside"
-	cont "of battle."
+	para "Je kunt ermee ook" ; "It also lets you"
+	line "op je #MON" ; "use FLY outside"
+	cont "VLIEGEN! Gaaf." ; "of battle."
 	prompt
 
 _CeruleanBadgeHouseRainbowBadgeText::
-	text "#MON up to L50"
-	line "will obey you."
+	text "#MON tot L50" ; "#MON up to L50"
+	line "gehoorzamen je." ; "will obey you."
 
-	para "Any higher, they"
-	line "become unruly!"
+	para "Ga erboven, en ze" ; "Any higher, they"
+	line "worden onrustig!" ; "become unruly!"
 
-	para "It also lets you"
-	line "use STRENGTH out-"
-	cont "side of battle."
+	para "Hiermee kun je ook" ; "It also lets you"
+	line "KRACHT gebruiken" ; "use STRENGTH out-"
+	cont "op grote stenen." ; "side of battle."
 	prompt
 
 _CeruleanBadgeHouseSoulBadgeText::
-	text "The DEFENSE of all"
-	line "#MON increases"
-	cont "a little bit."
+	text "De VERDEDIGING van" ; "The DEFENSE of all"
+	line "je #MON stijgt" ; "#MON increases"
+	cont "een klein beetje." ; "a little bit."
 
-	para "It also lets you"
-	line "use SURF outside"
-	cont "of battle."
+	para "Hiermee kan je ook" ; "It also lets you"
+	line "op de rug van je" ; "use SURF outside"
+	cont "#MON SURFEN." ; "of battle."
 	prompt
 
 _CeruleanBadgeHouseMarshBadgeText::
-	text "#MON up to L70"
-	line "will obey you."
+	text "#MON tot L70" ; "#MON up to L70"
+	line "gehoorzamen je." ; "will obey you."
 
-	para "Any higher, they"
-	line "become unruly!"
+	para "Ga erboven, en ze" ; "Any higher, they"
+	line "worden onrustig!" ; "become unruly!"
 	prompt
 
 _CeruleanBadgeHouseVolcanoBadgeText::
-	text "Your #MON's"
-	line "SPECIAL abilities"
-	cont "increase a bit."
+	text "De SPECIALE krach-" ; "Your #MON's"
+	line "ten van #MON" ; "SPECIAL abilities"
+	cont "stijgen 'n beetje." ; "increase a bit."
 	prompt
 
 _CeruleanBadgeHouseEarthBadgeText::
-	text "All #MON will"
-	line "obey you!"
+	text "Alle #MON luis-" ; "All #MON will"
+	line "teren naar je!" ; "obey you!"
 	prompt

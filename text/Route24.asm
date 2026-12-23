@@ -1,67 +1,67 @@
 _Route24CooltrainerM1YouBeatOurContestText::
-	text "Congratulations!"
-	line "You beat our 5"
-	cont "contest trainers!@"
+	text "Gefeliciteerd!" ; "Congratulations!"
+	line "Je hebt van alle" ; "You beat our 5"
+	cont "trainers gewonnen!@" ; "contest trainers!@"
 	text_end
 
 _Route24CooltrainerM1YouJustEarnedAPrizeText::
 	text_start
 
-	para "You just earned a"
-	line "fabulous prize!"
+	para "Jij verdient onze" ; "You just earned a"
+	line "fabuleuze prijs!" ; "fabulous prize!"
 	prompt
 
 _Route24CooltrainerM1ReceivedNuggetText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
+	line "een @" ; "a @"
 	text_ram wStringBuffer
 	text "!@" ; "!@"
 	text_end
 
 _Route24CooltrainerM1NoRoomText::
-	text "You don't have"
-	line "any room!"
+	text "Je hebt hier geen" ; "You don't have"
+	line "ruimte voor!" ; "any room!"
 	done
 
 _Route24CooltrainerM1JoinTeamRocketText::
-	text "By the way, would"
-	line "you like to join"
-	cont "TEAM ROCKET?"
+	text "Trouwens, wil je" ; "By the way, would"
+	line "bij TEAM ROCKET" ; "you like to join"
+	cont "aansluiten?" ; "TEAM ROCKET?"
 
-	para "We're a group"
-	line "dedicated to evil"
-	cont "using #MON!"
+	para "Wij zetten #MON" ; "We're a group"
+	line "in voor snode," ; "dedicated to evil"
+	cont "slechte plannen!" ; "using #MON!"
 
-	para "Want to join?"
+	para "Wil je meedoen?" ; "Want to join?"
 
-	para "Are you sure?"
+	para "Weet je het zeker?" ; "Are you sure?"
 
-	para "Come on, join us!"
+	para "Komaan, doe mee!" ; "Come on, join us!"
 
-	para "I'm telling you"
-	line "to join!"
+	para "Ik zeg het je niet" ; "I'm telling you"
+	line "nog eens!" ; "to join!"
 
-	para "OK, you need"
-	line "convincing!"
+	para "Oké, tijd voor de" ; "OK, you need"
+	line "zware middelen!" ; "convincing!"
 
-	para "I'll make you an"
-	line "offer you can't"
-	cont "refuse!"
+	para "Jij zult deze" ; "I'll make you an"
+	line "aanbieding nooit" ; "offer you can't"
+	cont "kunnen afwijzen!" ; "refuse!"
 	done
 
 _Route24CooltrainerM1DefeatedText::
 	text "Arrgh!" ; "Arrgh!"
-	line "You are good!"
+	line "Jij bent goed!" ; "You are good!"
 	prompt
 
 _Route24CooltrainerM1YouCouldBecomeATopLeaderText::
-	text "With your ability,"
-	line "you could become"
-	cont "a top leader in"
-	cont "TEAM ROCKET!"
+	text "Met jouw" ; "With your ability,"
+	line "vaardigheden werd" ; "you could become"
+	cont "je zo een grote" ; "a top leader in"
+	cont "ROCKET-leider!" ; "TEAM ROCKET!"
 	done
 
 _Route24CooltrainerM2BattleText::
-	text "I saw your feat"
-	line "from the grass!"
+	text "Ik heb je vanaf" ; "I saw your feat"
+	line "hier zien winnen!" ; "from the grass!"
 	done

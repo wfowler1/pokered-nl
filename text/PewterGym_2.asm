@@ -1,146 +1,147 @@
 _PewterGymBrockPostBattleAdviceText::
-	text "There are all"
-	line "kinds of trainers"
-	cont "in the world!"
+	text "Wereldwijd zijn" ; "There are all"
+	line "allerlei soorten" ; "kinds of trainers"
+	cont "trainers!" ; "in the world!"
 
-	para "You appear to be"
-	line "very gifted as a"
-	cont "#MON trainer!"
+	para "Jij hebt denk ik" ; "You appear to be"
+	line "talent als" ; "very gifted as a"
+	cont "#MON-trainer!" ; "#MON trainer!"
 
-	para "Go to the GYM in"
-	line "CERULEAN and test"
-	cont "your abilities!"
+	para "Ga naar de GYM in" ; "Go to the GYM in"
+	line "CERULEAN en test" ; "CERULEAN and test"
+	cont "je vaardigheden!" ; "your abilities!"
 	done
 
 _PewterGymBrockWaitTakeThisText::
-	text "Wait! Take this"
-	line "with you!"
+	text "Wacht! Neem dit" ; "Wait! Take this"
+	line "ook met je mee!" ; "with you!"
 	done
 
 _PewterGymReceivedTM34Text::
-	text "<PLAYER> received"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
 	line "TM34!@" ; "TM34!@"
 	text_end
 
 _TM34ExplanationText::
 	text_start
 
-	para "A TM contains a"
-	line "technique that"
-	cont "can be taught to"
-	cont "#MON!"
+	para "Een TM bevat een" ; "A TM contains a"
+	line "techniek die je" ; "technique that"
+	cont "aan je #MON" ; "can be taught to"
+	cont "kunt leren!" ; "#MON!"
 
-	para "A TM is good only"
-	line "once! So when you"
-	cont "use one to teach"
-	cont "a new technique,"
-	cont "pick the #MON"
-	cont "carefully!"
+	para "Een TM is slechts" ; "A TM is good only"
+	line "eenmalig te ge-" ; "once! So when you"
+	cont "bruiken! Dus denk" ; "use one to teach"
+	cont "goed na voordat" ; "a new technique,"
+	cont "je ze aan je" ; "pick the #MON"
+	cont "#MON geeft!" ; "carefully!"
 
-	para "TM34 contains"
-	line "BIDE!"
+	para "TM34 bevat" ; "TM34 contains"
+	line "WACHT AF!" ; "BIDE!"
 
-	para "Your #MON will"
-	line "absorb damage in"
-	cont "battle then pay"
-	cont "it back double!"
+	para "Je #MON zal" ; "Your #MON will"
+	line "schade absorberen" ; "absorb damage in"
+	cont "en dan dubbel en" ; "battle then pay"
+	cont "dwars uitbetalen!" ; "it back double!"
 	done
 
 _PewterGymTM34NoRoomText::
-	text "You don't have"
-	line "room for this!"
+	text "Je hebt hier geen" ; "You don't have"
+	line "ruimte voor!" ; "room for this!"
 	done
 
 _PewterGymBrockReceivedBoulderBadgeText::
-	text "I took"
-	line "you for granted."
+	text "Ik heb je flink" ; "I took"
+	line "onderschat." ; "you for granted."
 
-	para "As proof of your"
-	line "victory, here's"
-	cont "the BOULDERBADGE!"
+	para "Als bewijs voor je" ; "As proof of your"
+	line "overwinning krijg" ; "victory, here's"
+	cont "je de ROTSBADGE!" ; "the BOULDERBADGE!"
 
-	para "<PLAYER> received"
-	line "the BOULDERBADGE!@"
+	para "<PLAYER> ontving" ; "<PLAYER> received"
+	line "de ROTSBADGE!@" ; "the BOULDERBADGE!@"
 	text_end
 
 _PewterGymBrockBoulderBadgeInfoText::
 	text_start
 
-	para "That's an official"
-	line "#MON LEAGUE"
-	cont "BADGE!"
+	para "Dat is een" ; "That's an official"
+	line "officiële BADGE" ; "#MON LEAGUE"
+	cont "van de #MON-" ; "BADGE!"
+	cont "LEAGUE!"
 
-	para "Its bearer's"
-	line "#MON become"
-	cont "more powerful!"
+	para "De #MON van wie" ; "Its bearer's"
+	line "hem draagt worden" ; "#MON become"
+	cont "veel krachtiger!" ; "more powerful!"
 
-	para "The technique"
-	line "FLASH can now be"
-	cont "used any time!"
+	para "De techniek FLASH" ; "The technique"
+	line "kan nu altijd" ; "FLASH can now be"
+	cont "worden gebruikt!" ; "used any time!"
 	prompt
 
 _PewterGymCooltrainerMBattleText::
-	text "Stop right there,"
-	line "kid!"
+	text "Geen stap verder," ; "Stop right there,"
+	line "kind!" ; "kid!"
 
-	para "You're still light"
-	line "years from facing"
-	cont "BROCK!"
+	para "Je bent nog licht-" ; "You're still light"
+	line "jaren verwijderd" ; "years from facing"
+	cont "van BROCK!" ; "BROCK!"
 	done
 
 _PewterGymCooltrainerMEndBattleText::
-	text "Darn!"
+	text "Verdorie!" ; "Darn!"
 
-	para "Light years isn't"
-	line "time! It measures"
-	cont "distance!"
+	para "Lichtjaren meten" ; "Light years isn't"
+	line "geen tijd! Ze" ; "time! It measures"
+	cont "meten afstand!" ; "distance!"
 	prompt
 
 _PewterGymCooltrainerMAfterBattleText::
-	text "You're pretty hot,"
-	line "but not as hot"
-	cont "as BROCK!"
+	text "Je bent best cool," ; "You're pretty hot,"
+	line "maar niet zo cool" ; "but not as hot"
+	cont "als BROCK!" ; "as BROCK!"
 	done
 
 _PewterGymGuidePreAdviceText::
-	text "Hiya! I can tell"
-	line "you have what it"
-	cont "takes to become a"
-	cont "#MON champ!"
+	text "Yo! Ik zie dat je" ; "Hiya! I can tell"
+	line "het in je hebt om" ; "you have what it"
+	cont "#MON-kampioen" ; "takes to become a"
+	cont "te worden!" ; "#MON champ!"
 
-	para "I'm no trainer,"
-	line "but I can tell"
-	cont "you how to win!"
+	para "Ik ben zelf geen" ; "I'm no trainer,"
+	line "trainer, maar ik" ; "but I can tell"
+	cont "geef wel toptips!" ; "you how to win!"
 
-	para "Let me take you"
-	line "to the top!"
+	para "Klaar om zelf de" ; "Let me take you"
+	line "top te bereiken?" ; "to the top!"
 	done
 
 _PewterGymGuideBeginAdviceText::
-	text "All right! Let's"
-	line "get happening!"
+	text "Oké dan! Laat het" ; "All right! Let's"
+	line "feest beginnen!" ; "get happening!"
 	prompt
 
 _PewterGymGuideAdviceText::
-	text "The 1st #MON"
-	line "out in a match is"
-	cont "at the top of the"
-	cont "#MON LIST!"
+	text "Je eerste #MON" ; "The 1st #MON"
+	line "in een gevecht" ; "out in a match is"
+	cont "staat aan de top" ; "at the top of the"
+	cont "van je LIJST!" ; "#MON LIST!"
 
-	para "By changing the"
-	line "order of #MON,"
-	cont "matches could be"
-	cont "made easier!"
+	para "Door de volgorde" ; "By changing the"
+	line "van je #MON te" ; "order of #MON,"
+	cont "wisselen, wordt" ; "matches could be"
+	cont "vechten 'n makkie!" ; "made easier!"
 	done
 
 _PewterGymGuideFreeServiceText::
-	text "It's a free"
-	line "service! Let's"
-	cont "get happening!"
+	text "Mijn tips zijn he-" ; "It's a free"
+	line "lemaal gratis!" ; "service! Let's"
+	cont "Hier gaan we!" ; "get happening!"
 	prompt
 
 _PewterGymGuidePostBattleText::
-	text "Just as I thought!"
-	line "You're #MON"
-	cont "champ material!"
+	text "Zoals ik al dacht!" ; "Just as I thought!"
+	line "Jij gaat de #-" ; "You're #MON"
+	cont "MON-top bestormen!" ; "champ material!"
 	done

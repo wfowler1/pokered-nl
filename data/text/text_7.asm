@@ -1,200 +1,200 @@
 _ItemUseText001::
-	text "<PLAYER> used@"
+	text "<PLAYER> gebruikte@" ; "<PLAYER> used@"
 	text_end
 
 _ItemUseText002::
 	text_ram wStringBuffer
-	text "!"
+	text "!" ; "!"
 	done
 
 _GotOnBicycleText1::
-	text "<PLAYER> got on the@"
+	text "<PLAYER> ging op de@" ; "<PLAYER> got on the@"
 	text_end
 
 _GotOnBicycleText2::
 	text_ram wStringBuffer
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _GotOffBicycleText1::
-	text "<PLAYER> got off@"
+	text "<PLAYER> stapte van@" ; "<PLAYER> got off@"
 	text_end
 
 _GotOffBicycleText2::
-	text "the @"
+	text "de @" ; "the @"
 	text_ram wStringBuffer
-	text "."
+	text "." ; "."
 	prompt
 
 _ThrewAwayItemText::
-	text "Threw away"
+	text "Gooide" ; "Threw away"
 	line "@"
 	text_ram wNameBuffer
-	text "."
+	text " weg." ; "."
 	prompt
 
 _IsItOKToTossItemText::
-	text "Is it OK to toss"
+	text "Weggooien van" ; "Is it OK to toss"
 	line "@"
 	text_ram wStringBuffer
-	text "?"
+	text " OK?" ; "?"
 	prompt
 
 _TooImportantToTossText::
-	text "That's too impor-"
-	line "tant to toss!"
+	text "Te belangrijk om" ; "That's too impor-"
+	line "weg te gooien!" ; "tant to toss!"
 	prompt
 
 _AlreadyKnowsText::
 	text_ram wNameBuffer
-	text " knows"
+	text " kent" ; " knows"
 	line "@"
 	text_ram wStringBuffer
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _ConnectCableText::
-	text "Okay, connect the"
-	line "cable like so!"
+	text "OKé, verbind LINK-" ; "Okay, connect the"
+	line "kabel als volgt!" ; "cable like so!"
 	prompt
 
 _TradedForText::
-	text "<PLAYER> traded"
+	text "<PLAYER> ruilde" ; "<PLAYER> traded"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text " for"
+	text " voor" ; " for"
 	cont "@"
 	text_ram wInGameTradeReceiveMonName
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _WannaTrade1Text::
-	text "I'm looking for"
+	text "Ik zoek een" ; "I'm looking for"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "! Wanna"
+	text "! Wil" ; "! Wanna"
 
-	para "trade one for"
+	para "je ruilen voor" ; "trade one for"
 	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text "? "
+	text "?" ; "? "
 	done
 
 _NoTrade1Text::
-	text "Awww!"
-	line "Oh well..."
+	text "Awww!" ; "Awww!"
+	line "Helaas..." ; "Oh well..."
 	done
 
 _WrongMon1Text::
-	text "What? That's not"
+	text "Wat? Dat is geen" ; "What? That's not"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "!"
+	text "!" ; "!"
 
-	para "If you get one,"
-	line "come back here!"
+	para "Kom terug als je" ; "If you get one,"
+	line "eentje hebt!" ; "come back here!"
 	done
 
 _Thanks1Text::
-	text "Hey thanks!"
+	text "He bedankt!" ; "Hey thanks!"
 	done
 
 _AfterTrade1Text::
-	text "Isn't my old"
-	line "@"
+	text "Is m'n @" ; "Isn't my old"
 	text_ram wInGameTradeReceiveMonName
-	text " great?"
+	text "" ; " great?"
+	line "niet tof?"
 	done
 
 _WannaTrade2Text::
-	text "Hello there! Do"
-	line "you want to trade"
+	text "Hallo daar! Wil je" ; "Hello there! Do"
+	line "jouw @" ; "you want to trade"
 
-	para "your @"
 	text_ram wInGameTradeGiveMonName
 	text_start
-	line "for @"
+	para "ruilen voor mijn" ; "for @"
+	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text "?"
+	text "?" ; "?"
 	done
 
 _NoTrade2Text::
-	text "Well, if you"
-	line "don't want to..."
+	text "Nou, als je niet" ; "Well, if you"
+	line "wil..." ; "don't want to..."
 	done
 
 _WrongMon2Text::
-	text "Hmmm? This isn't"
+	text "Hmmm? Dit is niet" ; "Hmmm? This isn't"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "."
+	text "." ; "."
 
-	para "Think of me when"
-	line "you get one."
+	para "Denk aan me als je" ; "Think of me when"
+	line "eentje vindt." ; "you get one."
 	done
 
 _Thanks2Text::
-	text "Thanks!"
+	text "Bedankt!" ; "Thanks!"
 	done
 
 _AfterTrade2Text::
-	text "The @"
+	text "De @" ; "The @"
 	text_ram wInGameTradeGiveMonName
-	text " you"
-	line "traded to me"
+	text " die" ; " you"
+	line "je ruilde is" ; "traded to me"
 
-	para "went and evolved!"
+	para "geëvolueerd!" ; "went and evolved!"
 	done
 
 _WannaTrade3Text::
-	text "Hi! Do you have"
+	text "Hoi! Heb jij een" ; "Hi! Do you have"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "?"
+	text "?" ; "?"
 
-	para "Want to trade it"
-	line "for @"
+	para "Ruilen voor een" ; "Want to trade it"
+	line "@" ; "for @"
 	text_ram wInGameTradeReceiveMonName
-	text "?"
+	text "?" ; "?"
 	done
 
 _NoTrade3Text::
-	text "That's too bad."
+	text "Dat is jammer." ; "That's too bad."
 	done
 
 _WrongMon3Text::
-	text "...This is no"
+	text "...Dit is geen" ; "...This is no"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "."
+	text "." ; "."
 
-	para "If you get one,"
-	line "trade it with me!"
+	para "Als je een hebt," ; "If you get one,"
+	line "ruil met me!" ; "trade it with me!"
 	done
 
 _Thanks3Text::
-	text "Thanks pal!"
+	text "Bedankt maat!" ; "Thanks pal!"
 	done
 
 _AfterTrade3Text::
-	text "How is my old"
+	text "Hoe is het met" ; "How is my old"
 	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text "?"
+	text "?" ; "?"
 
-	para "My @"
+	para "Mijn @" ; "My @"
 	text_ram wInGameTradeGiveMonName
-	text " is"
-	line "doing great!"
+	text "" ; " is"
+	line "doet het goed!" ; "doing great!"
 	done
 
 _NothingToCutText::
-	text "There isn't"
-	line "anything to CUT!"
+	text "Er is niks om te" ; "There isn't"
+	line "SNIJDEN!" ; "anything to CUT!"
 	prompt
 
 _UsedCutText::
 	text_ram wNameBuffer
-	text " hacked"
-	line "away with CUT!"
+	text " hakte" ; " hacked"
+	line "rond met SNIJDEN." ; "away with CUT!"
 	prompt

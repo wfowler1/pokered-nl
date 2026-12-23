@@ -60,14 +60,14 @@ IF DEF(_DEBUG)
 	jp StartNewGameDebug
 
 DebugBattlePlayerName:
-	db "Tom@"
+	db "Tom@" ; "Tom@"
 
 DebugBattleRivalName:
-	db "Juerry@"
+	db "Juerry@" ; "Juerry@"
 
 DebugMenuOptions:
-	db   "FIGHT"
-	next "DEBUG@"
+	db   "FIGHT" ; "FIGHT"
+	next "DEBUG@" ; "DEBUG@"
 ELSE
 	ret
 ENDC

@@ -1,90 +1,90 @@
 _Route24CooltrainerM2EndBattleText::
-	text "I"
-	line "thought not!"
+	text "Dat dacht" ; "I"
+	line "ik niet!" ; "thought not!"
 	prompt
 
 _Route24CooltrainerM2AfterBattleText::
-	text "I hid because the"
-	line "people on the"
-	cont "bridge scared me!"
+	text "Ik verstopte me," ; "I hid because the"
+	line "de trainers op de" ; "people on the"
+	cont "brug waren te eng!" ; "bridge scared me!"
 	done
 
 _Route24CooltrainerM3BattleText::
-	text "OK! I'm No. 5!"
-	line "I'll stomp you!"
+	text "Oké! Ik ben Nr. 5!" ; "OK! I'm No. 5!"
+	line "Ik stamp je plat!" ; "I'll stomp you!"
 	done
 
 _Route24CooltrainerM3EndBattleText::
-	text "Whoa!"
-	line "Too much!"
+	text "Jakkes!" ; "Whoa!"
+	line "Da's te veel!" ; "Too much!"
 	prompt
 
 _Route24CooltrainerM3AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "Ik deed mijn best!" ; "I did my best, I"
+	line "Ik heb geen spijt!" ; "have no regrets!"
 	done
 
 _Route24CooltrainerF1BattleText::
-	text "I'm No. 4!"
-	line "Getting tired?"
+	text "Ik ben Nr. 4!" ; "I'm No. 4!"
+	line "Word je al moe?" ; "Getting tired?"
 	done
 
 _Route24CooltrainerF1EndBattleText::
-	text "I lost"
-	line "too!"
+	text "Ik heb" ; "I lost"
+	line "ook al verloren!" ; "too!"
 	prompt
 
 _Route24CooltrainerF1AfterBattleText::
-	text "I did my best, so"
-	line "I've no regrets!"
+	text "Ik deed mijn best," ; "I did my best, so"
+	line "ik heb geen spijt!" ; "I've no regrets!"
 	done
 
 _Route24Youngster1BattleText::
-	text "Here's No. 3!"
-	line "I won't be easy!"
+	text "Hier is Nr. 3!" ; "Here's No. 3!"
+	line "Ik ben geen eitje!" ; "I won't be easy!"
 	done
 
 _Route24Youngster1EndBattleText::
-	text "Ow!"
-	line "Stomped flat!"
+	text "Auw!" ; "Ow!"
+	line "Platgemept!" ; "Stomped flat!"
 	prompt
 
 _Route24Youngster1AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "Ik deed mijn best!" ; "I did my best, I"
+	line "Ik heb geen spijt!" ; "have no regrets!"
 	done
 
 _Route24CooltrainerF2BattleText::
-	text "I'm second!"
-	line "Now it's serious!"
+	text "Ik ben de tweede!" ; "I'm second!"
+	line "Geen grappen meer!" ; "Now it's serious!"
 	done
 
 _Route24CooltrainerF2EndBattleText::
-	text "How could I"
-	line "lose?"
+	text "Hoe kon ik" ; "How could I"
+	line "toch verliezen?" ; "lose?"
 	prompt
 
 _Route24CooltrainerF2AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "Ik deed mijn best!" ; "I did my best, I"
+	line "Ik heb geen spijt!" ; "have no regrets!"
 	done
 
 _Route24Youngster2BattleText::
-	text "This is NUGGET"
-	line "BRIDGE! Beat us 5"
-	cont "trainers and win"
-	cont "a fabulous prize!"
+	text "Dit is de GOUD-" ; "This is NUGGET"
+	line "KLOMPJESBRUG! Als" ; "BRIDGE! Beat us 5"
+	cont "je ons 5 verslaat" ; "trainers and win"
+	cont "win je een prijs!" ; "a fabulous prize!"
 
-	para "Think you got"
-	line "what it takes?"
+	para "Denk je dat je het" ; "Think you got"
+	line "in je hebt?" ; "what it takes?"
 	done
 
 _Route24Youngster2EndBattleText::
-	text "Whoo!"
-	line "Good stuff!"
+	text "Woeh!" ; "Whoo!"
+	line "Dat was 'n goeie!" ; "Good stuff!"
 	prompt
 
 _Route24Youngster2AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "Ik deed mijn best!" ; "I did my best, I"
+	line "Ik heb geen spijt!" ; "have no regrets!"
 	done

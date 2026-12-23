@@ -1,12 +1,12 @@
 _ViridianCityYoungster1Text::
-	text "Those # BALLs"
-	line "at your waist!"
-	cont "You have #MON!"
+	text "Die #BALLEN aan" ; "Those # BALLs"
+	line "je heup!" ; "at your waist!"
+	cont "Jij hebt #MON!" ; "You have #MON!"
 
-	para "It's great that"
-	line "you can carry and"
-	cont "use #MON any"
-	cont "time, anywhere!"
+	para "Echt geweldig dat" ; "It's great that"
+	line "je altijd #MON" ; "you can carry and"
+	cont "kunt meenemen en" ; "use #MON any"
+	cont "gebruiken!" ; "time, anywhere!"
 	done
 
 _ViridianCityGambler1GymAlwaysClosedText::
@@ -101,37 +101,37 @@ _ViridianCityFisherTM42NoRoomText::
 	done
 
 _ViridianCityOldManHadMyCoffeeNowText::
-	text "Ahh, I've had my"
-	line "coffee now and I"
-	cont "feel great!"
+	text "Ahh, ik heb mijn" ; "Ahh, I've had my"
+	line "koffie gehad en" ; "coffee now and I"
+	cont "ik voel me prima!" ; "feel great!"
 
-	para "Sure you can go"
-	line "through!"
+	para "Natuurlijk mag je" ; "Sure you can go"
+	line "verder!" ; "through!"
 
-	para "Are you in a"
-	line "hurry?"
+	para "Heb je toevallig" ; "Are you in a"
+	line "een beetje haast?" ; "hurry?"
 	done
 
 _ViridianCityOldManKnowHowToCatchPokemonText::
-	text "I see you're using"
-	line "a #DEX."
+	text "Ik zie dat je een" ; "I see you're using"
+	line "#DEX gebruikt." ; "a #DEX."
 
-	para "When you catch a"
-	line "#MON, #DEX"
-	cont "is automatically"
-	cont "updated."
+	para "Wanneer je een" ; "When you catch a"
+	line "#MON vangt," ; "#MON, #DEX"
+	cont "wordt de #DEX" ; "is automatically"
+	cont "bijgewerkt." ; "updated."
 
-	para "What? Don't you"
-	line "know how to catch"
-	cont "#MON?"
+	para "Huh? Weet je niet" ; "What? Don't you"
+	line "hoe je #MON" ; "know how to catch"
+	cont "moet vangen?" ; "#MON?"
 
-	para "I'll show you"
-	line "how to then."
+	para "Ik zal je laten" ; "I'll show you"
+	line "zien hoe dat moet." ; "how to then."
 	done
 
 _ViridianCityOldManTimeIsMoneyText::
-	text "Time is money..."
-	line "Go along then."
+	text "Tijd is geld..." ; "Time is money..."
+	line "Vooruit dan maar." ; "Go along then."
 	done
 
 _ViridianCityOldManYouNeedToWeakenTheTargetText::

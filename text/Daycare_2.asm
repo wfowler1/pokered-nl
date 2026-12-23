@@ -1,34 +1,34 @@
 _DaycareGentlemanAllRightThenText::
-	text "All right then,"
+	text "Oké dan," ; "All right then,"
 	line "@"
 	text_end
 
 _DaycareGentlemanComeAgainText::
-	text "come again."
+	text "tot snel." ; "come again."
 	done
 
 _DaycareGentlemanNoRoomForMonText::
-	text "You have no room"
-	line "for this #MON!"
+	text "Je hebt geen ruim-" ; "You have no room"
+	line "te voor #MON!" ; "for this #MON!"
 	done
 
 _DaycareGentlemanOnlyHaveOneMonText::
-	text "You only have one"
-	line "#MON with you."
+	text "Je hebt maar één" ; "You only have one"
+	line "#MON bij je." ; "#MON with you."
 	done
 
 _DaycareGentlemanCantAcceptMonWithHMText::
-	text "I can't accept a"
-	line "#MON that"
-	cont "knows an HM move."
+	text "Ik kan geen #-" ; "I can't accept a"
+	line "MON aannemen die" ; "#MON that"
+	cont "een VM-aanval kan." ; "knows an HM move."
 	done
 
 _DaycareGentlemanHeresYourMonText::
-	text "Thank you! Here's"
-	line "your #MON!"
+	text "Bedankt! Hier is" ; "Thank you! Here's"
+	line "je #MON!" ; "your #MON!"
 	prompt
 
 _DaycareGentlemanNotEnoughMoneyText::
-	text "Hey, you don't"
-	line "have enough ¥!"
+	text "Hey, je hebt niet" ; "Hey, you don't"
+	line "genoeg ¥!" ; "have enough ¥!"
 	done

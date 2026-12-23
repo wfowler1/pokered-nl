@@ -1,13 +1,13 @@
 _CeladonMansion1FMeowthText::
-	text "MEOWTH: Meow!@"
+	text "MEOWTH: Miauw!@" ; "MEOWTH: Meow!@"
 	text_end
 
 _CeladonMansion1FGrannyText::
-	text "My dear #MON"
-	line "keep me company."
+	text "Mijn lieve #MON" ; "My dear #MON"
+	line "zijn bij me." ; "keep me company."
 
-	para "MEOWTH even brings"
-	line "money home!"
+	para "MEOWTH brengt" ; "MEOWTH even brings"
+	line "zelfs geld thuis!" ; "money home!"
 	done
 
 _CeladonMansion1FClefairyText::
@@ -21,6 +21,6 @@ _CeladonMansion1FNidoranFText::
 	text_end
 
 _CeladonMansion1FManagersSuiteSignText::
-	text "CELADON MANSION"
-	line "Manager's Suite"
+	text "CELADON-FLAT" ; "CELADON MANSION"
+	line "Managerlounge" ; "Manager's Suite"
 	done

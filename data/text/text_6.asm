@@ -1,231 +1,231 @@
 _ItemUseBallText00::
-	text "It dodged the"
-	line "thrown BALL!"
+	text "Het ontweek de" ; "It dodged the"
+	line "geworpen BAL!" ; "thrown BALL!"
 
-	para "This #MON"
-	line "can't be caught!"
+	para "Kunt deze #MON" ; "This #MON"
+	line "niet vangen!" ; "can't be caught!"
 	prompt
 
 _ItemUseBallText01::
-	text "You missed the"
-	line "#MON!"
+	text "Je miste de" ; "You missed the"
+	line "#MON!" ; "#MON!"
 	prompt
 
 _ItemUseBallText02::
-	text "Darn! The #MON"
-	line "broke free!"
+	text "Bah! De #MON" ; "Darn! The #MON"
+	line "brak vrij!" ; "broke free!"
 	prompt
 
 _ItemUseBallText03::
-	text "Aww! It appeared"
-	line "to be caught! "
+	text "Aww! Het leek" ; "Aww! It appeared"
+	line "te zijn gelukt!" ; "to be caught! "
 	prompt
 
 _ItemUseBallText04::
-	text "Shoot! It was so"
-	line "close too!"
+	text "Verdraaid! Zo" ; "Shoot! It was so"
+	line "dichtbij ook!" ; "close too!"
 	prompt
 
 _ItemUseBallText05::
-	text "All right!"
+	text "Oké!" ; "All right!"
 	line "@"
 	text_ram wEnemyMonNick
-	text " was"
-	cont "caught!@"
+	text " is" ; " was"
+	cont "gevangen!@" ; "caught!@"
 	text_end
 
 _ItemUseBallText07::
 	text_ram wBoxMonNicks
-	text " was"
-	line "transferred to"
-	cont "BILL's PC!"
+	text " werd" ; " was"
+	line "verstuurd naar" ; "transferred to"
+	cont "BILL'S PC!" ; "BILL's PC!"
 	prompt
 
 _ItemUseBallText08::
 	text_ram wBoxMonNicks
-	text " was"
-	line "transferred to"
-	cont "someone's PC!"
+	text " werd" ; " was"
+	line "verstuurd naar" ; "transferred to"
+	cont "IEMAND'S PC!" ; "someone's PC!"
 	prompt
 
 _ItemUseBallText06::
-	text "New #DEX data"
-	line "will be added for"
-	cont "@"
+	text "Nieuwe #DEX-" ; "New #DEX data"
+	line "data toegevoegd" ; "will be added for"
+	cont "voor @" ; "@"
 	text_ram wEnemyMonNick
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _SurfingGotOnText::
-	text "<PLAYER> got on"
+	text "<PLAYER> klom op" ; "<PLAYER> got on"
 	line "@"
 	text_ram wNameBuffer
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _SurfingNoPlaceToGetOffText::
-	text "There's no place"
-	line "to get off!"
+	text "Je kunt nergens" ; "There's no place"
+	line "afstappen!" ; "to get off!"
 	prompt
 
 _VitaminStatRoseText::
 	text_ram wNameBuffer
-	text "'s"
+	text "'s" ; "'s"
 	line "@"
 	text_ram wStringBuffer
-	text " rose."
+	text " steeg." ; " rose."
 	prompt
 
 _VitaminNoEffectText::
-	text "It won't have any"
-	line "effect."
+	text "Het zal geen" ; "It won't have any"
+	line "effect hebben." ; "effect."
 	prompt
 
 _ThrewBaitText::
-	text "<PLAYER> threw"
-	line "some BAIT."
+	text "<PLAYER> gooide wat" ; "<PLAYER> threw"
+	line "AAS." ; "some BAIT."
 	done
 
 _ThrewRockText::
-	text "<PLAYER> threw a"
-	line "ROCK."
+	text "<PLAYER> gooide een" ; "<PLAYER> threw a"
+	line "STEEN." ; "ROCK."
 	done
 
 _PlayedFluteNoEffectText::
-	text "Played the #"
-	line "FLUTE."
+	text "Speelde de #-" ; "Played the #"
+	line "FLUIT." ; "FLUTE."
 
-	para "Now, that's a"
-	line "catchy tune!"
+	para "Nou, wat een leuk" ; "Now, that's a"
+	line "deuntje!" ; "catchy tune!"
 	prompt
 
 _FluteWokeUpText::
-	text "All sleeping"
-	line "#MON woke up."
+	text "Slapende #MON" ; "All sleeping"
+	line "werden wakker." ; "#MON woke up."
 	prompt
 
 _PlayedFluteHadEffectText::
-	text "<PLAYER> played the"
-	line "# FLUTE.@"
+	text "<PLAYER> speelde" ; "<PLAYER> played the"
+	line "de #FLUIT.@" ; "# FLUTE.@"
 	text_end
 
 _CoinCaseNumCoinsText::
-	text "Coins"
+	text "Munten" ; "Coins"
 	line "@"
 	text_bcd wPlayerCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " "
+	text "" ; " "
 	prompt
 
 _ItemfinderFoundItemText::
-	text "Yes! ITEMFINDER"
-	line "indicates there's"
-	cont "an item nearby."
+	text "Ja! DETECTOR" ; "Yes! ITEMFINDER"
+	line "ziet een voorwerp" ; "indicates there's"
+	cont "in de buurt." ; "an item nearby."
 	prompt
 
 _ItemfinderFoundNothingText::
-	text "Nope! ITEMFINDER"
-	line "isn't responding."
+	text "Nope! DETECTOR" ; "Nope! ITEMFINDER"
+	line "reageert niet." ; "isn't responding."
 	prompt
 
 _RaisePPWhichTechniqueText::
-	text "Raise PP of which"
-	line "technique?"
+	text "PP van welke" ; "Raise PP of which"
+	line "aanval verhogen?" ; "technique?"
 	done
 
 _RestorePPWhichTechniqueText::
-	text "Restore PP of"
-	line "which technique?"
+	text "PP van welke" ; "Restore PP of"
+	line "aanval herstellen?" ; "which technique?"
 	done
 
 _PPMaxedOutText::
 	text_ram wStringBuffer
-	text "'s PP"
-	line "is maxed out."
+	text "'s PP" ; "'s PP"
+	line "kan niet hoger." ; "is maxed out."
 	prompt
 
 _PPIncreasedText::
 	text_ram wStringBuffer
-	text "'s PP"
-	line "increased."
+	text "'s PP" ; "'s PP"
+	line "verhoogd." ; "increased."
 	prompt
 
 _PPRestoredText::
-	text "PP was restored."
+	text "AP werd hersteld." ; "PP was restored."
 	prompt
 
 _BootedUpTMText::
-	text "Booted up a TM!"
+	text "Startte een TM!" ; "Booted up a TM!"
 	prompt
 
 _BootedUpHMText::
-	text "Booted up an HM!"
+	text "Startte een VM!" ; "Booted up an HM!"
 	prompt
 
 _TeachMachineMoveText::
-	text "It contained"
+	text "Het bevatte" ; "It contained"
 	line "@"
 	text_ram wStringBuffer
-	text "!"
+	text "!" ; "!"
 
-	para "Teach @"
+	para "Leer @" ; "Teach @"
 	text_ram wStringBuffer
 	text_start
-	line "to a #MON?"
+	line "aan een #MON?" ; "to a #MON?"
 	done
 
 _MonCannotLearnMachineMoveText::
 	text_ram wNameBuffer
-	text " is not"
-	line "compatible with"
-	cont "@"
+	text " is" ; " is not"
+	line "niet compatibel" ; "compatible with"
+	cont "met @" ; "@"
 	text_ram wStringBuffer
-	text "."
+	text "." ; "."
 
-	para "It can't learn"
-	line "@"
+	para "Kan @" ; "It can't learn"
 	text_ram wStringBuffer
-	text "."
+	text "" ; "."
+	line "niet leren."
 	prompt
 
 _ItemUseNotTimeText::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that! "
+	text "OAK: <PLAYER>! Dit" ; "OAK: <PLAYER>!"
+	line "is niet het goede" ; "This isn't the"
+	cont "moment daarvoor!" ; "time to use that! "
 	prompt
 
 _ItemUseNotYoursToUseText::
-	text "This isn't yours"
-	line "to use!"
+	text "Dit is niet van" ; "This isn't yours"
+	line "jou!" ; "to use!"
 	prompt
 
 _ItemUseNoEffectText::
-	text "It won't have any"
-	line "effect."
+	text "Het zal geen" ; "It won't have any"
+	line "effect hebben." ; "effect."
 	prompt
 
 _ThrowBallAtTrainerMonText1::
-	text "The trainer"
-	line "blocked the BALL!"
+	text "Trainer blokkeerde" ; "The trainer"
+	line "de BAL!" ; "blocked the BALL!"
 	prompt
 
 _ThrowBallAtTrainerMonText2::
-	text "Don't be a thief!"
+	text "Niet stelen!" ; "Don't be a thief!"
 	prompt
 
 _NoCyclingAllowedHereText::
-	text "No cycling"
-	next "allowed here."
+	text "Fietsen is hier" ; "No cycling"
+	next "niet toegestaan." ; "allowed here."
 	prompt
 
 _NoSurfingHereText::
-	text "No SURFing on"
+	text "SURF niet op" ; "No SURFing on"
 	line "@"
 	text_ram wNameBuffer
-	text " here!"
+	text " hier!" ; " here!"
 	prompt
 
 _BoxFullCannotThrowBallText::
-	text "The #MON BOX"
-	line "is full! Can't"
-	cont "use that item!"
+	text "De #MON-BOX zit" ; "The #MON BOX"
+	line "vol! Voorwerp" ; "is full! Can't"
+	cont "niet bruikbaar!" ; "use that item!"
 	prompt
