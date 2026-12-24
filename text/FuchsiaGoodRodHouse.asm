@@ -1,24 +1,24 @@
 _FuchsiaGoodRodHouseFishingGuruText::
-	text "I'm the FISHING"
-	line "GURU's older"
-	cont "brother!"
+	text "Ik ben de oudere" ; "I'm the FISHING"
+	line "broer van de" ; "GURU's older"
+	cont "VISGOEROE!" ; "brother!"
 
-	para "I simply Looove"
-	line "fishing!"
+	para "Ik ben echt" ; "I simply Looove"
+	line "doool op vissen!" ; "fishing!"
 
-	para "Do you like to"
-	line "fish?"
+	para "Vis jij ook" ; "Do you like to"
+	line "graag?" ; "fish?"
 	done
 
 _FuchsiaGoodRodHouseFishingGuruReceivedGoodRodText::
-	text "Grand! I like"
-	line "your style!"
+	text "Geweldig! Jou mag" ; "Grand! I like"
+	line "ik wel!" ; "your style!"
 
-	para "Take this and"
-	line "fish, young one!"
+	para "Pak aan en vis," ; "Take this and"
+	line "jonkie!" ; "fish, young one!"
 
-	para "<PLAYER> received"
-	line "a @"
+	para "<PLAYER> ontving" ; "<PLAYER> received"
+	line "een @" ; "a @"
 	text_ram wStringBuffer
 	text "!@" ; "!@"
 	text_end
@@ -29,11 +29,11 @@ _FuchsiaGoodRodHouseFishingGuruThatsSoDisappointingText::
 	done
 
 _FuchsiaGoodRodHouseFishingGuruHowAreTheFishText::
-	text "Hello there,"
+	text "Hallo daar," ; "Hello there,"
 	line "<PLAYER>!" ; "<PLAYER>!"
 
-	para "How are the fish"
-	line "biting?"
+	para "Bijten de vissen" ; "How are the fish"
+	line "nog een beetje?" ; "biting?"
 	done
 
 _FuchsiaGoodRodHouseFishingGuruNoRoomText::

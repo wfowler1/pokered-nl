@@ -96,7 +96,7 @@ _CinnabarGymSuperNerd2BattleText::
 	done
 
 _CinnabarGymSuperNerd2EndBattleText::
-	text "Ik geef me" ; "I"
+	text "Ik geef mij" ; "I"
 	line "over!" ; "surrender!"
 	prompt
 

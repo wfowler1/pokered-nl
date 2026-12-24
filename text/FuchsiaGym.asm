@@ -1,26 +1,26 @@
 _FuchsiaGymKogaBeforeBattleText::
-	text "KOGA: Fwahahaha!"
+	text "KOGA: Fwahahaha!" ; "KOGA: Fwahahaha!"
 
-	para "A mere child like"
-	line "you dares to"
-	cont "challenge me?"
+	para "Een klein kind als" ; "A mere child like"
+	line "jij durft mij uit" ; "you dares to"
+	cont "te dagen?" ; "challenge me?"
 
-	para "Very well, I"
-	line "shall show you"
-	cont "true terror as a"
-	cont "ninja master!"
+	para "Prima, ik zal je" ; "Very well, I"
+	line "als ninjameester" ; "shall show you"
+	cont "ware angst" ; "true terror as a"
+	cont "inboezemen!" ; "ninja master!"
 
-	para "You shall feel"
-	line "the despair of"
-	cont "poison and sleep"
-	cont "techniques!"
+	para "Je zult de wanhoop" ; "You shall feel"
+	line "voelen van gif-" ; "the despair of"
+	cont "en slaap-" ; "poison and sleep"
+	cont "technieken!" ; "techniques!"
 	done
 
 _FuchsiaGymKogaReceivedSoulBadgeText::
-	text "Humph!"
-	line "You have proven"
-	cont "your worth!"
+	text "Humf!" ; "Humph!"
+	line "Je hebt je waar-" ; "You have proven"
+	cont "digheid bewezen!" ; "your worth!"
 
-	para "Here! Take the"
-	line "SOULBADGE!"
+	para "Hier, neem de" ; "Here! Take the"
+	line "ZIELBADGE!" ; "SOULBADGE!"
 	prompt

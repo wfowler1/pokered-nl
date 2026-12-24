@@ -23,9 +23,9 @@ _AgathaBeforeBattleText::
 	done
 
 _AgathaEndBattleText::
-	text "Oh ho!"
-	line "You're something"
-	cont "special, child!"
+	text "Zozo! Jij hebt" ; "Oh ho!"
+	line "een bijzondere" ; "You're something"
+	cont "gave, kind!" ; "special, child!"
 	prompt
 
 _AgathaAfterBattleText::

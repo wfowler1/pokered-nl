@@ -252,7 +252,7 @@ SafariSteps:
 	db "/500@" ; "/500@"
 
 SafariBallText:
-	db "BALL×× @"
+	db "BAL×× @" ; "BALL×× @"
 
 GetTileAndCoordsInFrontOfPlayer:
 	call GetPredefRegisters

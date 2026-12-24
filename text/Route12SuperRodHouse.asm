@@ -1,23 +1,23 @@
 _Route12SuperRodHouseFishingGuruDoYouLikeToFishText::
-	text "I'm the FISHING"
-	line "GURU's brother!"
+	text "Ik ben de broer" ; "I'm the FISHING"
+	line "van de VISGOEROE!" ; "GURU's brother!"
 
-	para "I simply Looove"
-	line "fishing!"
+	para "Ik hou zooo van" ; "I simply Looove"
+	line "vissen!" ; "fishing!"
 
-	para "Do you like to"
-	line "fish?"
+	para "Vis jij ook" ; "Do you like to"
+	line "graag?" ; "fish?"
 	done
 
 _Route12SuperRodHouseFishingGuruReceivedSuperRodText::
-	text "Grand! I like"
-	line "your style!"
+	text "Geweldig! Jou mag" ; "Grand! I like"
+	line "ik wel!" ; "your style!"
 
-	para "Take this and"
-	line "fish, young one!"
+	para "Pak aan en vis," ; "Take this and"
+	line "jonkie!" ; "fish, young one!"
 
-	para "<PLAYER> received"
-	line "a @"
+	para "<PLAYER> ontving" ; "<PLAYER> received"
+	line "een @" ; "a @"
 	text_ram wStringBuffer
 	text "!@" ; "!@"
 	text_end
@@ -25,13 +25,13 @@ _Route12SuperRodHouseFishingGuruReceivedSuperRodText::
 _Route12SuperRodHouseFishingGuruFishingWayOfLifeText::
 	text_start
 
-	para "Fishing is a way"
-	line "of life!"
+	para "Vissen is een" ; "Fishing is a way"
+	line "levensstijl!" ; "of life!"
 
-	para "From the seas to"
-	line "rivers, go out"
-	cont "and land the big"
-	cont "one!"
+	para "Van de zee tot" ; "From the seas to"
+	line "de rivier, een" ; "rivers, go out"
+	cont "grote vis geeft" ; "and land the big"
+	cont "veel plezier!" ; "one!"
 	done
 
 _Route12SuperRodHouseFishingGuruThatsDisappointingText::
@@ -40,23 +40,23 @@ _Route12SuperRodHouseFishingGuruThatsDisappointingText::
 	done
 
 _Route12SuperRodHouseFishingGuruTryFishingText::
-	text "Hello there,"
-	line "<PLAYER>!"
+	text "Hallo daar," ; "Hello there,"
+	line "<PLAYER>!" ; "<PLAYER>!"
 
-	para "Use the SUPER ROD"
-	line "in any water!"
-	cont "You can catch"
-	cont "different kinds"
-	cont "of #MON."
+	para "Gebruik de SUPER-" ; "Use the SUPER ROD"
+	line "HENGEL in elke" ; "in any water!"
+	cont "waterbron. Je kan" ; "You can catch"
+	cont "verschillende" ; "different kinds"
+	cont "#MON vangen." ; "of #MON."
 
-	para "Try fishing"
-	line "wherever you can!"
+	para "Probeer te vissen" ; "Try fishing"
+	line "waar je ook kan!" ; "wherever you can!"
 	done
 
 _Route12SuperRodHouseFishingGuruNoRoomText::
-	text "Oh no!"
+	text "Oh nee!" ; "Oh no!"
 
-	para "I had a gift for"
-	line "you, but you have"
-	cont "no room for it!"
+	para "Ik had een cadeau" ; "I had a gift for"
+	line "voor je, maar je" ; "you, but you have"
+	cont "hebt geen ruimte!" ; "no room for it!"
 	done

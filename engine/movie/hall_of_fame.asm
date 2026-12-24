@@ -92,7 +92,7 @@ AnimateHallOfFame:
 	ret
 
 HallOfFameText:
-	db "HALL OF FAME@"
+	db "ERELIJST@" ; "HALL OF FAME@"
 
 HoFShowMonOrPlayer:
 	call ClearScreen
@@ -178,9 +178,9 @@ HoFDisplayMonInfo:
 	jp PlayCry
 
 HoFMonInfoText:
-	db   "LEVEL/"
-	next "TYPE1/"
-	next "TYPE2/@"
+	db   "LEVEL/" ; "LEVEL/"
+	next "TYPE1/" ; "TYPE1/"
+	next "TYPE2/@" ; "TYPE2/@"
 
 HoFLoadPlayerPics:
 	ld de, RedPicFront
@@ -251,7 +251,7 @@ HoFPrintTextAndDelay:
 	jp DelayFrames
 
 HoFPlayTimeText:
-	db "PLAY TIME@"
+	db "SPEELTIJD@" ; "PLAY TIME@"
 
 HoFMoneyText:
 	db "GELD@" ; "MONEY@"

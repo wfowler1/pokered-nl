@@ -63,10 +63,10 @@ StartMenuPokedexText:
 	db "POKéDEX@" ; "POKéDEX@"
 
 StartMenuPokemonText:
-	db "POKéMON@"
+	db "POKéMON@" ; "POKéMON@"
 
 StartMenuItemText:
-	db "VOORW.@" ; "ITEM@"
+	db "TAS@" ; "ITEM@"
 
 StartMenuSaveText:
 	db "OPSLAAN@" ; "SAVE@"

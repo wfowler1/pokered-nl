@@ -1,9 +1,11 @@
 _CinnabarLabMetronomeRoomScientist1Text::
-	text "Tch-tch-tch!"
-	line "I made a cool TM!"
+	text "Ts-ts-ts!" ; "Tch-tch-tch!"
+	line "Ik heb een coole" ; "I made a cool TM!"
+	cont "TM gemaakt!"
 
-	para "It can cause all"
-	line "kinds of fun!"
+	para "Het kan allerlei" ; "It can cause all"
+	line "leuke dingen" ; "kinds of fun!"
+	cont "veroorzaken!"
 	prompt
 
 _CinnabarLabMetronomeRoomScientist1ReceivedTM35Text::
@@ -14,14 +16,15 @@ _CinnabarLabMetronomeRoomScientist1ReceivedTM35Text::
 	text_end
 
 _CinnabarLabMetronomeRoomScientist1TM35ExplanationText::
-	text "Tch-tch-tch!"
-	line "That's the sound"
-	cont "of a METRONOME!"
+	text "Ts-ts-ts!" ; "Tch-tch-tch!"
+	line "Dat is het geluid" ; "That's the sound"
+	cont "van 'n METRONOOM!" ; "of a METRONOME!"
 
-	para "It tweaks your"
-	line "#MON's brain"
-	cont "into using moves"
-	cont "it doesn't know!"
+	para "Het past je" ; "It tweaks your"
+	line "#MON's brein" ; "#MON's brain"
+	cont "aan zodat het" ; "into using moves"
+	cont "aanvallen doet" ; "it doesn't know!"
+	cont "die het niet kent!"
 	done
 
 _CinnabarLabMetronomeRoomScientist1TM35NoRoomText::
@@ -36,29 +39,31 @@ _CinnabarLabMetronomeRoomScientist2Text::
 	done
 
 _CinnabarLabMetronomeRoomPCText::
-	text "There's an e-mail"
-	line "message!"
+	text "Er is een" ; "There's an e-mail"
+	line "emailbericht!" ; "message!"
 
 	para "..." ; "..."
 
-	para "The 3 legendary"
-	line "bird #MON are"
-	cont "ARTICUNO, ZAPDOS"
-	cont "and MOLTRES."
+	para "De 3 legendarische" ; "The 3 legendary"
+	line "vogel-#MON" ; "bird #MON are"
+	cont "zijn ARTICUNO," ; "ARTICUNO, ZAPDOS"
+	cont "ZAPDOS en MOLTRES" ; "and MOLTRES."
 
-	para "Their whereabouts"
-	line "are unknown."
+	para "Hun locaties zijn" ; "Their whereabouts"
+	line "onbekend." ; "are unknown."
 
-	para "We plan to explore"
-	line "the cavern close"
-	cont "to CERULEAN."
+	para "We zijn van plan" ; "We plan to explore"
+	line "de grot nabij" ; "the cavern close"
+	cont "CERULEAN te" ; "to CERULEAN."
+	cont "verkennen."
 
-	para "From: #MON"
-	line "RESEARCH TEAM"
+	para "Van: #MON" ; "From: #MON"
+	line "ONDERZOEKSTEAM" ; "RESEARCH TEAM"
 
 	para "..." ; "..."
 	done
 
 _CinnabarLabMetronomeRoomAmberPipeText::
-	text "An amber pipe!"
+	text "Een barnstenen" ; "An amber pipe!"
+	cont "pijp!"
 	done

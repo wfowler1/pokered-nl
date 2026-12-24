@@ -1,21 +1,21 @@
 _VermilionGymLTSurgePreBattleText::
-	text "Hey, kid! What do"
-	line "you think you're"
-	cont "doing here?"
+	text "Hee, jochie! Wat" ; "Hey, kid! What do"
+	line "denk je dat je" ; "you think you're"
+	cont "hier doet?" ; "doing here?"
 
-	para "You won't live"
-	line "long in combat!"
-	cont "That's for sure!"
+	para "Het slagveld" ; "You won't live"
+	line "overleef je niet!" ; "long in combat!"
+	cont "Dat staat vast!" ; "That's for sure!"
 
-	para "I tell you kid,"
-	line "electric #MON"
-	cont "saved me during"
-	cont "the war!"
+	para "Ik zeg je, elek-" ; "I tell you kid,"
+	line "trische #MON" ; "electric #MON"
+	cont "redden mij tij-" ; "saved me during"
+	cont "dens de oorlog!" ; "the war!"
 
-	para "They zapped my"
-	line "enemies into"
-	cont "paralysis!"
+	para "Die schokten mijn" ; "They zapped my"
+	line "vijanden tot" ; "enemies into"
+	cont "verlamming!" ; "paralysis!"
 
-	para "The same as I'll"
-	line "do to you!"
+	para "Ik doe hetzelfde" ; "The same as I'll"
+	line "met jou!" ; "do to you!"
 	done

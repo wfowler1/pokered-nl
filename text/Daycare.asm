@@ -1,62 +1,62 @@
 _DaycareGentlemanIntroText::
-	text "I run a DAYCARE."
-	line "Would you like me"
-	cont "to raise one of"
-	cont "your #MON?"
+	text "Ik run een DAGVER-" ; "I run a DAYCARE."
+	line "BLIJF. Zal ik een" ; "Would you like me"
+	cont "van je #MON" ; "to raise one of"
+	cont "opvoeden?" ; "your #MON?"
 	done
 
 _DaycareGentlemanWhichMonText::
-	text "Which #MON"
-	line "should I raise?"
+	text "Welke #MON" ; "Which #MON"
+	line "zal ik opvoeden?" ; "should I raise?"
 	prompt
 
 _DaycareGentlemanWillLookAfterMonText::
-	text "Fine, I'll look"
-	line "after @"
+	text "Prima, ik zal even" ; "Fine, I'll look"
+	line "op @" ; "after @"
 	text_ram wNameBuffer
 	text_start
-	cont "for a while."
+	cont "letten." ; "for a while."
 	prompt
 
 _DaycareGentlemanComeSeeMeInAWhileText::
-	text "Come see me in"
-	line "a while."
+	text "Kom over een" ; "Come see me in"
+	line "tijdje terug." ; "a while."
 	done
 
 _DaycareGentlemanMonHasGrownText::
-	text "Your @"
+	text "Jouw @" ; "Your @"
 	text_ram wNameBuffer
 	text_start
-	line "has grown a lot!"
+	line "is veel gegroeid!" ; "has grown a lot!"
 
-	para "By level, it's"
-	line "grown by @"
+	para "Het level is ge-" ; "By level, it's"
+	line "stegen met @" ; "grown by @"
 	text_decimal wDayCareNumLevelsGrown, 1, 3
-	text "!"
+	text "!" ; "!"
 
-	para "Aren't I great?"
+	para "Ik ben goed, he?" ; "Aren't I great?"
 	prompt
 
 _DaycareGentlemanOweMoneyText::
-	text "You owe me ¥@"
+	text "Ik krijg nog ¥@" ; "You owe me ¥@"
 	text_bcd wDayCareTotalCost, 2 | LEADING_ZEROES | LEFT_ALIGN
 	text_start
-	line "for the return"
-	cont "of this #MON."
+	line "van je voor" ; "for the return"
+	cont "deze #MON." ; "of this #MON."
 	done
 
 _DaycareGentlemanGotMonBackText::
-	text "<PLAYER> got"
+	text "<PLAYER> kreeg" ; "<PLAYER> got"
 	line "@"
 	text_ram wDayCareMonName
-	text " back!"
+	text " terug!" ; " back!"
 	done
 
 _DaycareGentlemanMonNeedsMoreTimeText::
-	text "Back already?"
-	line "Your @"
+	text "Alweer terug?" ; "Back already?"
+	line "Jouw @" ; "Your @"
 	text_ram wNameBuffer
 	text_start
-	cont "needs some more"
-	cont "time with me."
+	cont "heeft meer tijd" ; "needs some more"
+	cont "met mij nodig." ; "time with me."
 	prompt

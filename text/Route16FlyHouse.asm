@@ -25,8 +25,8 @@ _Route16FlyHouseBrunetteGirlHM02ExplanationText::
 	done
 
 _Route16FlyHouseBrunetteGirlHM02NoRoomText::
-	text "You don't have any"
-	line "room for this."
+	text "Je hebt hier geen" ; "You don't have any"
+	line "plek voor." ; "room for this."
 	done
 
 _Route16FlyHouseFearowText::

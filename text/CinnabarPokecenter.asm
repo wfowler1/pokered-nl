@@ -1,21 +1,23 @@
 _CinnabarPokecenterCooltrainerFText::
-	text "You can cancel"
-	line "evolution."
+	text "Je kunt evolutie" ; "You can cancel"
+	line "annuleren." ; "evolution."
 
-	para "When a #MON is"
-	line "evolving, you can"
-	cont "stop it and leave"
-	cont "it the way it is."
+	para "Als een #MON" ; "When a #MON is"
+	line "evolueert, kun je" ; "evolving, you can"
+	cont "het stoppen zodat" ; "stop it and leave"
+	cont "het blijft zoals" ; "it the way it is."
+	cont "het is."
 	done
 
 _CinnabarPokecenterGentlemanText::
-	text "Do you have any"
-	line "friends?"
+	text "Heb je wat" ; "Do you have any"
+	line "vrienden?" ; "friends?"
 
-	para "#MON you get"
-	line "in trades grow"
-	cont "very quickly."
+	para "#MON die je" ; "#MON you get"
+	line "geruild hebt," ; "in trades grow"
+	cont "groeien erg snel." ; "very quickly."
 
-	para "I think it's"
-	line "worth a try!"
+	para "Ik denk dat 't" ; "I think it's"
+	line "het proberen" ; "worth a try!"
+	cont "waard is!"
 	done

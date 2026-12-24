@@ -28,30 +28,32 @@ _PokemonTower2FRivalVictoryText::
 	prompt
 
 _PokemonTower2FRivalHowsYourDexText::
-	text "How's your #DEX"
-	line "coming, pal?"
-	cont "I just caught a"
-	cont "CUBONE!"
+	text "Hoe gaat het met" ; "How's your #DEX"
+	line "je #DEX, maat?" ; "coming, pal?"
+	cont "Ik heb net een" ; "I just caught a"
+	cont "CUBONE gevangen!" ; "CUBONE!"
 
-	para "I can't find the"
-	line "grown-up MAROWAK"
-	cont "yet!"
+	para "Ik kan de vol-" ; "I can't find the"
+	line "wassen MAROWAK" ; "grown-up MAROWAK"
+	cont "nog niet vinden!" ; "yet!"
 
-	para "I doubt there are"
-	line "any left! Well, I"
-	cont "better get going!"
-	cont "I've got a lot to"
-	cont "accomplish, pal!"
+	para "Ik denk dat er" ; "I doubt there are"
+	line "geen meer over" ; "any left! Well, I"
+	cont "zijn! Nou, ik ga" ; "better get going!"
+	cont "er vandoor! Ik" ; "I've got a lot to"
+	cont "heb een hoop te" ; "accomplish, pal!"
+	cont "bereiken, maat!"
 
-	para "Smell ya later!"
+	para "Aju paraplu!" ; "Smell ya later!"
 	done
 
 _PokemonTower2FChannelerText::
-	text "Even we could not"
-	line "identify the"
-	cont "wayward GHOSTs!"
+	text "Zelfs wij konden" ; "Even we could not"
+	line "de verloren" ; "identify the"
+	cont "GEESTen niet" ; "wayward GHOSTs!"
+	cont "identificeren!"
 
-	para "A SILPH SCOPE"
-	line "might be able to"
-	cont "unmask them."
+	para "Een SILPHKIJKER" ; "A SILPH SCOPE"
+	line "kan ze misschien" ; "might be able to"
+	cont "ontmaskeren." ; "unmask them."
 	done
