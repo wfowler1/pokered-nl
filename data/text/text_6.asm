@@ -214,7 +214,7 @@ _ThrowBallAtTrainerMonText2::
 
 _NoCyclingAllowedHereText::
 	text "Fietsen is hier" ; "No cycling"
-	next "niet toegestaan." ; "allowed here."
+	line "niet toegestaan." ; "allowed here."
 	prompt
 
 _NoSurfingHereText::
