@@ -68,7 +68,7 @@ LinkCableHelpText2:
 	text_end
 
 HowToLinkText:
-	db   "HOE TE LINKEN" ; "HOW TO LINK"
+	db   "UITLEG LINK" ; "HOW TO LINK"
 	next "COLOSSEUM" ; "COLOSSEUM"
 	next "RUILCENTRUM" ; "TRADE CENTER"
 	next "STOP LEZEN@" ; "STOP READING@"
@@ -192,7 +192,7 @@ StatusAilmentText1:
 StatusAilmentText2:
 	db   " BRN" ; " BRN"
 	next " BVR" ; " FRZ"
-	next " SLUIT@" ; " QUIT@"
+	next " STOP@" ; " QUIT@"
 
 	db "@" ; unused
 

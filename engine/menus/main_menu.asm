@@ -596,15 +596,15 @@ DisplayOptionMenu:
 
 TextSpeedOptionText:
 	db   "TEKSTSNELH." ; "TEXT SPEED"
-	next "SNEL  MID  TRAAG@" ; " FAST  MEDIUM SLOW@"
+	next " SNEL  MEDIUM TRAG@" ; " FAST  MEDIUM SLOW@"
 
 BattleAnimationOptionText:
 	db   "VECHTANIMATIE" ; "BATTLE ANIMATION"
-	next "AAN     UIT@" ; " ON       OFF@"
+	next " AAN      UIT@" ; " ON       OFF@"
 
 BattleStyleOptionText:
 	db   "VECHTSTIJL" ; "BATTLE STYLE"
-	next "WISSEL  VAST@" ; " SHIFT    SET@"
+	next " SHIFT    SET@" ; " SHIFT    SET@"
 
 OptionMenuCancelText:
 	db "SLUIT@" ; "CANCEL@"

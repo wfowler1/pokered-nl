@@ -927,7 +927,7 @@ _TrainerAboutToUseText::
 
 _TrainerSentOutText::
 	text_ram wTrainerName
-	text " stuurde" ; " sent"
+	text " koos" ; " sent"
 	line "@" ; "out @"
 	text_ram wEnemyMonNick
 	text "!" ; "!"
@@ -1301,7 +1301,7 @@ _PlayerMon1Text::
 
 _PlayerMon2Text::
 	text_ram wBattleMonNick
-	text "@" ; " @"
+	text " @" ; " @"
 	text_end
 
 _EnoughText::

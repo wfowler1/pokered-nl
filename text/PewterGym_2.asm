@@ -52,8 +52,8 @@ _PewterGymTM34NoRoomText::
 	done
 
 _PewterGymBrockReceivedBoulderBadgeText::
-	text "Ik heb je flink" ; "I took"
-	line "onderschat." ; "you for granted."
+	text "Ik" ; "I took"
+	line "onderschatte je." ; "you for granted."
 
 	para "Als bewijs voor je" ; "As proof of your"
 	line "overwinning krijg" ; "victory, here's"
@@ -75,7 +75,7 @@ _PewterGymBrockBoulderBadgeInfoText::
 	line "hem draagt worden" ; "#MON become"
 	cont "veel krachtiger!" ; "more powerful!"
 
-	para "De techniek FLASH" ; "The technique"
+	para "De techniek FITS" ; "The technique"
 	line "kan nu altijd" ; "FLASH can now be"
 	cont "worden gebruikt!" ; "used any time!"
 	prompt
@@ -90,7 +90,8 @@ _PewterGymCooltrainerMBattleText::
 	done
 
 _PewterGymCooltrainerMEndBattleText::
-	text "Verdorie!" ; "Darn!"
+	text "Ver-" ; "Darn!"
+	line "dorie!"
 
 	para "Lichtjaren meten" ; "Light years isn't"
 	line "geen tijd! Ze" ; "time! It measures"

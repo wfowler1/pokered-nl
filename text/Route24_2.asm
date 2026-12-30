@@ -1,6 +1,6 @@
 _Route24CooltrainerM2EndBattleText::
-	text "Dat dacht" ; "I"
-	line "ik niet!" ; "thought not!"
+	text "Dat" ; "I"
+	line "dacht ik niet!" ; "thought not!"
 	prompt
 
 _Route24CooltrainerM2AfterBattleText::
@@ -15,8 +15,8 @@ _Route24CooltrainerM3BattleText::
 	done
 
 _Route24CooltrainerM3EndBattleText::
-	text "Jakkes!" ; "Whoa!"
-	line "Da's te veel!" ; "Too much!"
+	text "Wauw!" ; "Whoa!"
+	line "Te veel dit!" ; "Too much!"
 	prompt
 
 _Route24CooltrainerM3AfterBattleText::
@@ -80,7 +80,7 @@ _Route24Youngster2BattleText::
 	done
 
 _Route24Youngster2EndBattleText::
-	text "Woeh!" ; "Whoo!"
+	text "Wah!" ; "Whoo!"
 	line "Dat was 'n goeie!" ; "Good stuff!"
 	prompt
 

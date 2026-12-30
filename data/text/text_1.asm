@@ -34,7 +34,7 @@ _ItsABiteText::
 	prompt
 
 _ExclamationText::
-	text "!"
+	text "!" ; "!"
 	done
 
 _GroundRoseText::
@@ -136,7 +136,7 @@ _OaksAideGotItemText::
 	text "<PLAYER> kreeg het" ; "<PLAYER> got the"
 	line "@"
 	text_ram wOaksAideRewardItemName
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _OaksAideNoRoomText::

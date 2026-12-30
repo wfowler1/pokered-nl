@@ -15,8 +15,8 @@ _SilphCo3FRocketBattleText::
 	done
 
 _SilphCo3FRocketEndBattleText::
-	text "Ik geef" ; "I give"
-	line "op!" ; "up!"
+	text "Ik" ; "I give"
+	line "geef op!" ; "up!"
 	prompt
 
 _SilphCo3FRocketAfterBattleText::
@@ -32,8 +32,8 @@ _SilphCo3FScientistBattleText::
 	done
 
 _SilphCo3FScientistEndBattleText::
-	text "Je had me echt" ; "You"
-	line "te pakken!" ; "really got me!"
+	text "Je had" ; "You"
+	line "me te pakken!" ; "really got me!"
 	prompt
 
 _SilphCo3FScientistAfterBattleText::

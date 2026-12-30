@@ -3,7 +3,7 @@ _ViridianForestYoungster1Text::
 	line "wat vrienden!" ; "some friends!"
 
 	para "Ze zoeken naar" ; "They're out for"
-	line "#MONgevechten!" ; "#MON fights!"
+	line "#MON-gevechten!" ; "#MON fights!"
 	done
 
 _ViridianForestYoungster2BattleText::
@@ -48,9 +48,8 @@ _ViridianForestYoungster4BattleText::
 	done
 
 _ViridianForestYoungster4EndBattleText::
-	text "Ik geef op!" ; "I"
-	line "Je bent hier" ; "give! You're good"
-	cont "goed in!" ; "at this!"
+	text "Ik" ; "I"
+	line "geef op! Goed zo!" ; "give! You're good"
 	prompt
 
 _ViridianForestYoungster4AfterBattleText::

@@ -29,8 +29,8 @@ _MtMoonB2FSuperNerdTheyreBothMineText::
 	done
 
 _MtMoonB2FSuperNerdOkIllShareText::
-	text "Oké, vooruit!" ; "OK!"
-	line "Ik zal delen!" ; "I'll share!"
+	text "Oké," ; "OK!"
+	line "vooruit! Delen!" ; "I'll share!"
 	prompt
 
 _MtMoonB2fSuperNerdEachTakeOneText::
@@ -80,8 +80,8 @@ _MtMoonB2FRocket2BattleText::
 	done
 
 _MtMoonB2FRocket2EndBattleText::
-	text "Ik ben de lucht" ; "I blew"
-	line "in gevlogen!" ; "it!"
+	text "Ik ben de" ; "I blew"
+	line "lucht in gegaan!" ; "it!"
 	prompt
 
 _MtMoonB2FRocket2AfterBattleText::
@@ -97,8 +97,8 @@ _MtMoonB2FRocket3BattleText::
 	done
 
 _MtMoonB2FRocket3EndBattleText::
-	text "Zo zeg, jij" ; "So, you"
-	line "bent best goed." ; "are good."
+	text "Zo zeg," ; "So, you"
+	line "jij bent goed." ; "are good."
 	prompt
 
 _MtMoonB2FRocket3AfterBattleText::
@@ -114,7 +114,7 @@ _MtMoonB2FRocket4BattleText::
 	done
 
 _MtMoonB2FRocket4EndBattleText::
-	text "Ik kook werkelijk" ; "I'm"
+	text "Ik kook" ; "I'm"
 	line "van woede!" ; "steamed!"
 	prompt
 

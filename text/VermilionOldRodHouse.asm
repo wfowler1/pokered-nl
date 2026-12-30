@@ -19,7 +19,7 @@ _VermilionOldRodHouseFishingGuruTakeThisText::
 	para "<PLAYER> ontving" ; "<PLAYER> received"
 	line "een @" ; "an @"
 	text_ram wStringBuffer
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _VermilionOldRodHouseFishingGuruFishingIsAWayOfLifeText::

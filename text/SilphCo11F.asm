@@ -106,7 +106,7 @@ _SilphCo11FRocket1BattleText::
 	done
 
 _SilphCo11FRocket1EndBattleText::
-	text "Niet doen..." ; "Don't..."
+	text "Nee..." ; "Don't..."
 	line "Alsjeblieft!" ; "Please!"
 	prompt
 

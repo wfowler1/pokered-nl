@@ -30,7 +30,8 @@ _PokemonTower7FRocket1BattleText::
 	done
 
 _PokemonTower7FRocket1EndBattleText::
-	text "Ik geef 't op!" ; "I give up!"
+	text "Ik geef 't" ; "I give up!"
+	line "op!"
 	prompt
 
 _PokemonTower7FRocket1AfterBattleText::
@@ -49,8 +50,8 @@ _PokemonTower7FRocket2BattleText::
 	done
 
 _PokemonTower7FRocket2EndBattleText::
-	text "Alsjeblieft!" ; "Please!"
-	line "Hou op!" ; "No more!"
+	text "Hou alsje-" ; "Please!"
+	line "blieft op!" ; "No more!"
 	prompt
 
 _PokemonTower7FRocket2AfterBattleText::
@@ -68,8 +69,8 @@ _PokemonTower7FRocket3BattleText::
 	done
 
 _PokemonTower7FRocket3EndBattleText::
-	text "Met ROCKET valt" ; "Don't"
-	line "niet te sollen!" ; "fight us ROCKETs!"
+	text "Sol niet" ; "Don't"
+	line "met ROCKETs!" ; "fight us ROCKETs!"
 	prompt
 
 _PokemonTower7FRocket3AfterBattleText::

@@ -58,8 +58,8 @@ _CeruleanGymMistyTM11NoRoomText::
 	done
 
 _CeruleanGymMistyReceivedCascadeBadgeText::
-	text "Wow! Je bent" ; "Wow!"
-	line "te veel voor me!" ; "You're too much!"
+	text "Wow! Je" ; "Wow!"
+	line "bent te sterk!" ; "You're too much!"
 
 	para "Oké!" ; "All right!"
 
@@ -76,8 +76,8 @@ _CeruleanGymBattleText1::
 	done
 
 _CeruleanGymEndBattleText1::
-	text "Je hebt me" ; "You"
-	line "overrompeld!" ; "overwhelmed me!"
+	text "Je" ; "You"
+	line "overrompelde me!" ; "overwhelmed me!"
 	prompt
 
 _CeruleanGymAfterBattleText1::
@@ -95,8 +95,8 @@ _CeruleanGymBattleText2::
 	done
 
 _CeruleanGymEndBattleText2::
-	text "Dat kan niet" ; "That"
-	line "waar zijn!" ; "can't be!"
+	text "Dat kan" ; "That"
+	line "niet waar zijn!" ; "can't be!"
 	prompt
 
 _CeruleanGymAfterBattleText2::

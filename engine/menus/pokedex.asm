@@ -360,10 +360,10 @@ DrawPokedexVerticalLine:
 	ret
 
 PokedexSeenText:
-	db "GEZIEN@" ; "SEEN@"
+	db "GEZ@" ; "SEEN@"
 
 PokedexOwnText:
-	db "BEZIT@" ; "OWN@"
+	db "BEZ@" ; "OWN@"
 
 PokedexContentsText:
 	db "INHOUD@" ; "CONTENTS@"
@@ -372,7 +372,7 @@ PokedexMenuItemsText:
 	db   "DATA" ; "DATA"
 	next "GIL" ; "CRY"
 	next "GBD" ; "AREA"
-	next "SLUIT@" ; "QUIT@"
+	next "STOP@" ; "QUIT@"
 
 ; tests if a pokemon's bit is set in the seen or owned pokemon bit fields
 ; INPUT:

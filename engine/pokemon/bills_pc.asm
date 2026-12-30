@@ -339,8 +339,8 @@ DisplayMonListMenu:
 	ret
 
 BillsPCMenuText:
-	db   "STORT <PKMN>" ; "WITHDRAW <PKMN>"
-	next "HAAL <PKMN>" ; "DEPOSIT <PKMN>"
+	db   "HAAL <PKMN>" ; "WITHDRAW <PKMN>"
+	next "STORT <PKMN>" ; "DEPOSIT <PKMN>"
 	next "LOSLATEN <PKMN>" ; "RELEASE <PKMN>"
 	next "WISSEL BOX" ; "CHANGE BOX"
 	next "Spreek je!" ; "SEE YA!"

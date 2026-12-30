@@ -68,7 +68,8 @@ _RocketHideoutB4FRocket3BattleText::
 	done
 
 _RocketHideoutB4FRocket3EndBattleText::
-	text "Nee!" ; "No!"
+	text "Ah," ; "No!"
+	line "nee!"
 	prompt
 
 _RocketHideoutB4FRocket3AfterBattleText::

@@ -88,7 +88,7 @@ _VermilionCitySailor2Text::
 	done
 
 _VermilionCitySignText::
-	text "VERMILION CITY"
+	text "VERMILION CITY" ; "VERMILION CITY"
 	line "Haven van" ; "The Port of"
 	cont "Zonsondergangen" ; "Exquisite Sunsets"
 	done
